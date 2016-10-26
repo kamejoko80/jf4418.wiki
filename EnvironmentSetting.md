@@ -9,16 +9,18 @@ of PC configuration:
 
 Update Ubuntu and install some necessary software packages 
 
-[cols="2"]
-|===
-|plain
-|plain
-|RED
-{set:cellbgcolor:red}
-|plain
-{set:cellbgcolor!}
-|===
-
+<table>
+  <tbody>
+    <tr>
+      <td>Key 1</td>
+      <td>Value 1</td>
+    </tr>
+    <tr>
+      <td>Key 2</td>
+      <td>Value 2</td>
+    </tr>
+  </tbody>
+</table>
 
 $  sudo apt -get update
  
