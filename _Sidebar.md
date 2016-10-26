@@ -7,4 +7,4 @@
 
 [UserManual]: https://github.com/myproject/wiki/Technical-documentation
 [Schematic]: https://github.com/myproject/wiki/User-manual
-[InstallPrebuiltImage] : https://github.com/myproject/wiki/User-manual
+[InstallPrebuiltImage]: https://github.com/myproject/wiki/User-manual
