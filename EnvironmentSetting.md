@@ -10,9 +10,8 @@ of PC configuration:
 Update Ubuntu and install some necessary software packages 
 
 
-```diff
-this will be highlighted in green
-this will be highlighted in red
+```html
+<font size="2" color="blue">This is some text!</font>
 ```
 
 
