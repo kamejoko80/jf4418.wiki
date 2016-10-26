@@ -9,6 +9,10 @@ of PC configuration:
 
 Update Ubuntu and install some necessary software packages 
 
+
+| sudo apt -get update |
+|------|
+
 <table> 
   <tbody>
     <tr>
