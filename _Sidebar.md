@@ -4,8 +4,8 @@
 * [User Manual][UserManual]
 * [Schematic][Schematic]
 
-[UserManual]: https://github.com/pdtechvn/jf4418/wiki
-[Schematic]: https://github.com/pdtechvn/jf4418/wiki
+[UserManual]: https://github.com/pdtechvn/jf4418/raw/master/document/JF4418_DevBoard_User_Guide_v1.0.pdf
+[Schematic]: https://github.com/pdtechvn/jf4418/raw/master/document/JF4418_REVB_Schematic.pdf
 
 #[**Getting Start**](https://github.com/pdtechvn/jf4418/wiki)
 * [Environment Setting][EvironmentSetting]
