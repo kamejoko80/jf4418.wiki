@@ -10,8 +10,8 @@ of PC configuration:
 Update Ubuntu and install some necessary software packages 
 
 
-| sudo apt -get update |
-|------|
+<p style='color:red'>This is some red text.</p>
+
 
 <table> 
   <tbody>
