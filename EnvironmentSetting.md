@@ -9,6 +9,17 @@ of PC configuration:
 
 Update Ubuntu and install some necessary software packages 
 
+[cols="2"]
+|===
+|plain
+|plain
+|RED
+{set:cellbgcolor:red}
+|plain
+{set:cellbgcolor!}
+|===
+
+
 $  sudo apt -get update
  
 $  sudo apt -get install git-core gnupg flex bison gperf build-essential zip curl libc6-dev libncurses5- dev:i386 
