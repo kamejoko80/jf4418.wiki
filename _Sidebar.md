@@ -1,6 +1,4 @@
-# Home
-* [Home][home]
-[home]: https://github.com/pdtechvn/jf4418/wiki
+# Home https://github.com/pdtechvn/jf4418/wiki
 
 # Getting Start
 * [Technical documentation][techdocs]
