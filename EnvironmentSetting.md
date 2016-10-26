@@ -11,8 +11,8 @@ Update Ubuntu and install some necessary software packages
 
 
 ```diff
-+ this will be highlighted in green
-- this will be highlighted in red
+this will be highlighted in green
+this will be highlighted in red
 ```
 
 
