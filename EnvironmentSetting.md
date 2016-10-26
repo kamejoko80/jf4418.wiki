@@ -10,7 +10,10 @@ of PC configuration:
 Update Ubuntu and install some necessary software packages 
 
 
-<p style='color:red'>This is some red text.</p>
+```diff
++ this will be highlighted in green
+- this will be highlighted in red
+```
 
 
 <table> 
