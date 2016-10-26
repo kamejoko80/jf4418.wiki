@@ -9,9 +9,6 @@ of PC configuration:
 
 Update Ubuntu and install some necessary software packages 
 
-----|------|----
-foo | foo  | foo
-
 <table> 
   <tbody>
     <tr>
