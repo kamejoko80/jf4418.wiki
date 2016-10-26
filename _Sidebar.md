@@ -1,4 +1,4 @@
-# My menu
+# Getting Start
 * [Home][home]
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
