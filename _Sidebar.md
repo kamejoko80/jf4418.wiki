@@ -7,7 +7,7 @@
 
 [UserManual]: https://github.com/pdtechvn/jf4418/raw/master/document/JF4418_DevBoard_User_Guide_v1.0.pdf
 [Schematic]: https://github.com/pdtechvn/jf4418/raw/master/document/JF4418_REVB_Schematic.pdf
-[USBDriver]: https://github.com/pdtechvn/jf4418/raw/master/document/JF4418_REVB_Schematic.pdf
+[USBDriver]: https://github.com/pdtechvn/jf4418/wiki/USBDriver
 
 #[**Getting Start**](https://github.com/pdtechvn/jf4418/wiki)
 * [Environment Setting][EvironmentSetting]
