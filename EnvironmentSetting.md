@@ -9,7 +9,8 @@ of PC configuration:
 
 Update Ubuntu and install some necessary software packages 
 
-<table> style="color: green">
+<table> 
+  <style="color: green">
   <tbody>
     <tr>
       <td>Key 1</td>
