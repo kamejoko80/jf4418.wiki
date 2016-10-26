@@ -9,6 +9,26 @@ of PC configuration:
 
 Update Ubuntu and install some necessary software packages 
 
+<informaltable
+frame="all"
+rowsep="1" colsep="1"
+>
+<tgroup cols="2">
+<colspec colname="col_1" colwidth="50*"/>
+<colspec colname="col_2" colwidth="50*"/>
+<tbody>
+<row>
+<entry align="left" valign="top"><simpara>a</simpara></entry>
+<entry align="left" valign="top"><simpara>b</simpara></entry>
+</row>
+<row>
+<entry align="left" valign="top"><?dbfo bgcolor="red"?><simpara>d</simpara></entry>
+<entry align="left" valign="top"><simpara>e</simpara></entry>
+</row>
+</tbody>
+</tgroup>
+</informaltable>
+
 <table> 
   <tbody>
     <tr>
