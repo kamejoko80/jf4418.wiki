@@ -1,8 +1,10 @@
 #[**Home**](https://github.com/pdtechvn/jf4418/wiki)
 
 #[**Getting Start**](https://github.com/pdtechvn/jf4418/wiki)
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [User Manual][UserManual]
+* [Schematic][Schematic]
+* [Install Prebuilt Image][InstallPrebuiltImage]
 
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[UserManual]: https://github.com/myproject/wiki/Technical-documentation
+[Schematic]: https://github.com/myproject/wiki/User-manual
+[InstallPrebuiltImage] : https://github.com/myproject/wiki/User-manual
