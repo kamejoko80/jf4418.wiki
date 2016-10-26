@@ -7,7 +7,7 @@ of PC configuration:
     * RAM 4GB or higher. 
     * Ubuntu distro 12.04 or higher.
 
-Update Ubuntu and install some necessary software packages :+1: 
+Update Ubuntu and install some necessary software packages 
 
 $  sudo apt -get update
  
