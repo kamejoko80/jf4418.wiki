@@ -9,11 +9,9 @@ of PC configuration:
 
 Update Ubuntu and install some necessary software packages 
 
-
-```html
-<p><font size="3" color="red">This is some text!</font></p>
+```diff
++ $ sudo apt -get update
 ```
-
 
 <table> 
   <tbody>
