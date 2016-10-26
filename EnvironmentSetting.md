@@ -9,11 +9,7 @@ of PC configuration:
 
 Update Ubuntu and install some necessary software packages 
 
-dog | bird | cat
-----|------|----
-foo | foo  | foo
-bar | bar  | bar
-baz | baz  | baz
+| foo |
 
 <table> 
   <tbody>
