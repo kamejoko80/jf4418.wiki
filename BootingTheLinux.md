@@ -54,4 +54,12 @@ User name is root with no password.
 Changing password for root 
 New password: 
 ```
+
+##  LINUX SETTINGS  ##
+
+First, to configure WIFI connection, we follow below steps
+
+```
+# wpa_passphrase ssid 
+```
     
