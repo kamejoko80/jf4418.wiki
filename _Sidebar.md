@@ -17,5 +17,5 @@
 
 [EvironmentSetting]: https://github.com/pdtechvn/jf4418/wiki/EnvironmentSetting
 [InstallPrebuiltImage]: https://github.com/pdtechvn/jf4418/wiki/InstallPrebuiltImage 
-[InstallFromBuildrootSource]: https://github.com/pdtechvn/jf4418/wiki
+[InstallFromBuildrootSource]: https://github.com/pdtechvn/jf4418/wiki/InstallFromBuildRootSource
 [BootingTheLinux]: https://github.com/pdtechvn/jf4418/wiki/BootingTheLinux
