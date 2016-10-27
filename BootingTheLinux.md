@@ -17,7 +17,7 @@ Insert micro SD into micro SD card socket on JF4418, after power on, the board r
 
 <details>
     <summary>s5p4418# setenv bootargs 'console=ttyAMA0,115200n8 root=/dev/mmcblk0p2 rootfstype=ext4 rootwait 
-init=/sbin/init systemd.show_status=false g_ether.host_addr =82:cf:ce:fa:44:18 lcd=HDMI720P60'</summary><p>
+init=/sbin/init systemd.show_status=false g_ether.host_addr=82:cf:ce:fa:44:18 lcd=HDMI720P60'</summary><p>
 ```diff
 + bootargs is an u-boot environment variable, it defines parameters which are transferred to Linux kernel when system starts up.
 ``` 
