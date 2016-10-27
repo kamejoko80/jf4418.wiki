@@ -11,11 +11,11 @@ Update Ubuntu and install some necessary software packages
 
 <details>
     <summary> sudo apt-get update</summary>
-    
-    ```diff
-    Run this command to update package of your PC Linux.
-    ```  
 </details>
+
+    ```diff
+    + Run this command to update package of your PC Linux.
+    ```  
 
 $  sudo apt-get update
  
