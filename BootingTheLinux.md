@@ -4,7 +4,7 @@
 
 To boot the Linux, we need to configure u-boot parameters such as bootcmd, bootargs ...
 
-**Note: We do this steps just onetime right after installing Linux image into micro SD card. **
+## We do this steps just onetime right after installing Linux image into micro SD card. ##
 
 Insert micro SD into micro SD card socket on JF4418, after power on, the board runs u-boot with console prompt s5p4418#, run the bellow commands to set up u-boot environment variables
 
