@@ -10,7 +10,7 @@ of PC configuration:
 Update Ubuntu and install some necessary software packages 
 
 <details>
-    <summary>sudo apt-get update</summary><p>
+    <summary><font color="#3377AA">sudo apt-get update</summary><p>
 ```diff
 + Run this command to update package of your PC Linux
 ``` 
