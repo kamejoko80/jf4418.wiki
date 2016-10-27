@@ -11,9 +11,22 @@ Update Ubuntu and install some necessary software packages
 
 <details>
     <summary>Linux Commands</summary>
-    <p>
 
-    </p>
+```html
+<h2>Example of code</h2>
+
+<pre>
+    <div class="container">
+        <div class="block two first">
+            <h2>Your title</h2>
+            <div class="wrap">
+            //Your content
+            </div>
+        </div>
+    </div>
+</pre>
+```
+
 </details>
 
 $  sudo apt -get update
