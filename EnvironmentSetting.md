@@ -17,14 +17,11 @@ Update Ubuntu and install some necessary software packages
 ```diff
 + Run this command to update package of your PC Linux
 ```
-
-
-
 <details>
-    <summary> sudo apt-get update</summary>
-    
-    Run this command to update package of your PC Linux 
-
+    <summary>sudo apt-get update</summary>
+    <p>
+    Run this command to update package of your PC Linux  
+    </p>
 </details>
 
 
