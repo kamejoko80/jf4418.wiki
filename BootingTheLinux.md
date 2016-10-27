@@ -60,4 +60,55 @@ First, to configure WIFI connection, we follow below steps
 ```
 # wpa_passphrase ssid 
 ```
-    
+
+For example
+
+```
+# wpa_passphrase myssid 
+reading passphrase from stdin 
+# mypassword 
+```
+
+Then we have the following result
+
+```
+network={ 
+    ssid="myssid"  
+    #psk="mypassword" 
+    psk=2f0568b3492812bd56b946dbaf3fd7dd669b9a4602a09aa6462ff057949b025c  
+} 
+```
+
+Edit file wpa_supplicant.conf as bellow command
+
+```
+# vi /etc/wpa_supplicant.conf  
+```
+
+Add above network setting into wpa_supplicant.conf, the file contain should be
+
+```
+ctrl_interface=/var/run/wpa_supplicant 
+ap_scan=1 
+network={ 
+    ssid="myssid"  
+    #psk="mypassword" 
+    psk=2f0568b3492812bd56b946dbaf3fd7dd669b9a4602a09aa6462ff057949b025c  
+}
+```
+
+Restart Linux in order to restart the WIFI network.
+
+```
+#  reboot  
+```
+
+Test WIFI connection by using ping command
+
+```
+# ping www.google.com  
+PING www.google.com (216.58.221.228): 56 data bytes 
+64 bytes from 216.58.221.228: seq=0 ttl=50 time=40.261 ms  
+64 bytes from 216.58.221.228: seq=1 ttl=50 time=46.323 ms 
+```
+     
