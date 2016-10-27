@@ -18,7 +18,7 @@ Update Ubuntu and install some necessary software packages
 + Run this command to update package of your PC Linux
 ```
 <details>
-    <summary>sudo apt-get update</summary>
+    <summary>sudo apt-get update</summary><p>
 ```diff
 + Run this command to update package of your PC Linux
 ``` 
