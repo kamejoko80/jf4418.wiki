@@ -40,7 +40,7 @@ init=/sbin/init systemd.show_status=false g_ether.host_addr=82:cf:ce:fa:44:18 lc
 
 After reset, Linux system will boot up and requests user login on UART console as bellow
 
-```javascript
+```
 Welcome to Buildroot
 buildroot login:
 ```
