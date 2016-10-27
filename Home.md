@@ -2,6 +2,8 @@
 
 JF4418 is a high performance single board computer (SBC) and low cost, high-expansion embedded platform using a low cost S5PC4418 quad-core ARM cortex-A9 processor from Samsung. 
 
+![](https://github.com/pdtechvn/jf4418/raw/master/images/BoardSnapShort.jpeg)
+
 **BLOCK DIAGRAM**
 
 ![](https://raw.githubusercontent.com/pdtechvn/jf4418/master/images/JF4418_Block_Diagram.png)
