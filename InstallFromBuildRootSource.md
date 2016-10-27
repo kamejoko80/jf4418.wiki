@@ -46,7 +46,7 @@ After building successfully, follow below steps to install Linux image into micr
 # cd output/deploy  
 ```
 
-When first build, we need to build u-boot source code by using external toolschain (just once time only)
+When first build, we need to build u-boot source code by using external toolschain
 
 ```
 # sudo ./build_uboot.sh
