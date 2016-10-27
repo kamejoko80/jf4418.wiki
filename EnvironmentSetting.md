@@ -9,18 +9,11 @@ of PC configuration:
 
 Update Ubuntu and install some necessary software packages 
 
-```diff
-+ this will be highlighted in green
-- this will be highlighted in red
-```
-
-```diff
-+ Run this command to update package of your PC Linux
-```
 <details>
     <summary>sudo apt-get update</summary><p>
 ```diff
 + Run this command to update package of your PC Linux
++ Run one time
 ``` 
 </details>
 
