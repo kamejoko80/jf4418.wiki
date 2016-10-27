@@ -10,26 +10,11 @@ of PC configuration:
 Update Ubuntu and install some necessary software packages 
 
 <details>
-    <summary>Linux Commands</summary>
-
-```html
-<h2>Example of code</h2>
-
-<pre>
-    <div class="container">
-        <div class="block two first">
-            <h2>Your title</h2>
-            <div class="wrap">
-            //Your content
-            </div>
-        </div>
-    </div>
-</pre>
-```
-
+    <summary># sudo apt-get update</summary>
+    Run this command to update package of your PC Linux.
 </details>
 
-$  sudo apt -get update
+$  sudo apt-get update
  
 $  sudo apt -get install git-core gnupg flex bison gperf build-essential zip curl libc6-dev libncurses5- dev:i386 
 x11proto -core -dev libx11-dev:i386 libreadline6 -dev:i386 libgl1-mesa-glx:i386 libgl1 -mesa-dev g++-multilib 
