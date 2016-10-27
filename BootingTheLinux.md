@@ -9,14 +9,14 @@ To boot the Linux, we need to configure u-boot parameters such as bootcmd, boota
 Insert micro SD into micro SD card socket on JF4418, after power on, the board runs u-boot with console prompt s5p4418#, run the bellow commands to set up u-boot environment variables
 
 <details>
-    <summary>s5p4418# setenv bootcmd 'fatload mmc 0:1 0x48000000 uImage; bootm 0x48000000'</summary><p>
+    <summary>setenv bootcmd 'fatload mmc 0:1 0x48000000 uImage; bootm 0x48000000'</summary><p>
 ```diff
 + The CPU runs bootcmd to boot the Linux OS, firstly it loads uImage from SD card (in FAT32 partition) into DRAM at address 0x48000000, then start the Linux kernel.
 ``` 
 </details>
 
 <details>
-    <summary>s5p4418# setenv bootargs 'console=ttyAMA0,115200n8 root=/dev/mmcblk0p2 rootfstype=ext4 rootwait 
+    <summary>setenv bootargs 'console=ttyAMA0,115200n8 root=/dev/mmcblk0p2 rootfstype=ext4 rootwait 
 init=/sbin/init systemd.show_status=false g_ether.host_addr=82:cf:ce:fa:44:18 lcd=HDMI720P60'</summary><p>
 ```diff
 + bootargs is an u-boot environment variable, it defines parameters which are transferred to Linux kernel when system starts up.
