@@ -3,12 +3,12 @@
 We can compile Linux source code and install to the miro SD card by following bellow steps
 
 ```
-#  mkdir jf4418_buildroot 
-#  cd jf4418_buildroot  
-#  git clone https://github.com/pdtechvn/jf4418_buildroot_ext.git 
-#  git clone git://git.buildroot.net/buildroot 
-#  cd buildroot  
-#  git checkout 2015.11.x
+# mkdir jf4418_buildroot 
+# cd jf4418_buildroot  
+# git clone https://github.com/pdtechvn/jf4418_buildroot_ext.git 
+# git clone git://git.buildroot.net/buildroot 
+# cd buildroot  
+# git checkout 2015.11.x
 ```
  
 There are two buildroot default configurations
@@ -21,13 +21,13 @@ There are two buildroot default configurations
 Let’s build minimum Linux image 
 
 ``` 
-#  make BR2_EXTERNAL=../jf4418_buildroot_ext jf4418_defconfig
+# make BR2_EXTERNAL=../jf4418_buildroot_ext jf4418_defconfig
 ```
 
 We can include more software package to build, in this case we run menuconfig command
 
 ```
-#  make menuconfig
+# make menuconfig
 ```
 
 Then select more software packages if we need include them into Linux root file system (rootfs)
