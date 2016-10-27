@@ -6,7 +6,7 @@ JF4418 is a high performance single board computer (SBC) and low cost, high-expa
 
 **BLOCK DIAGRAM**
 
-![](https://raw.githubusercontent.com/pdtechvn/jf4418/master/images/JF4418_Block_Diagram.png)
+<img src="https://raw.githubusercontent.com/pdtechvn/jf4418/master/images/JF4418_Block_Diagram.png" width="48">
 
 **FEATURES**
 
