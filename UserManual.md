@@ -27,4 +27,41 @@ JF4418 is a high performance single board computer (SBC) and low cost, high-expa
 
 JF4418 board dimension (mm) as the following image
 
- 
+<img src="https://github.com/pdtechvn/jf4418/raw/master/images/BoardDimension.jpg" width="600">
+
+## 1.4 BOARD COMPONENT DESCRIPTION
+### 1.4.1 TOP VIEW
+
+01. GPIO extension Header.
+02. RTC backup battery holder.
+03. 5VDC power connector.
+04. CSI Cammera connector.
+05. AP6212 combo WIFI + Bluetooth BLE module.
+06. 2 x DDR3 DDRAM chip.
+07. Speaker, head phone out, mic in connector.
+08. TFT LCD FPC connector.
+09. JTAG (DNP)
+10. USB OTG connector.
+11. USB to COM connector.
+12. 4 x USB host connector.
+13. HDMI type A connector.
+14. GB ethernet RG45 connector. 
+
+<img src="https://github.com/pdtechvn/jf4418/raw/master/images/BoardComponentTop.jpg" width="600">
+
+### 1.4.2 BOTTOM VIEW
+
+01. Reset button
+02. Android PWR button key
+03. Micro SD card socket
+
+<img src="https://github.com/pdtechvn/jf4418/raw/master/images/BoardComponentBop.jpg" width="600">
+
+## 1.5 BOARD IO HEADER DESCRIPTION
+
+* GPIO high level 3.3V.  
+* GPIO low level 0V.  
+* DC3V3 is regulated voltage output, maximum current ~ 2A (includes on board components).  
+* DC5V is 5V over voltage protected output, maximum current ~3.4A depends on IRML6401 MOSFET.  
+
+<img src="https://github.com/pdtechvn/jf4418/raw/master/images/IOHeader.jpg" width="600">
