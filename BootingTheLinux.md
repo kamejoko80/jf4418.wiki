@@ -15,6 +15,6 @@ To boot the Linux, we need to configure u-boot parameters such as bootcmd, boota
     <summary>s5p4418# setenv bootargs 'console=ttyAMA0,115200n8 root=/dev/mmcblk0p2 rootfstype=ext4 rootwait 
 init=/sbin/init systemd.show_status=false g_ether.host_addr =82:cf:ce:fa:44:18 lcd=HDMI720P60'</summary><p>
 ```diff
-+ Run this command to update package of your PC Linux
++ bootargs is an u-boot environment variable, it defines parameters which are transferred to Linux kernel when system starts up.
 ``` 
 </details>  
