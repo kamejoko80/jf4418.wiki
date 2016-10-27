@@ -10,9 +10,10 @@ of PC configuration:
 Update Ubuntu and install some necessary software packages 
 
 <details>
-<p>
-  <summary>Linux Commands</summary>
-</p>
+    <summary>Linux Commands</summary>
+    <p>
+
+    </p>
 </details>
 
 $  sudo apt -get update
