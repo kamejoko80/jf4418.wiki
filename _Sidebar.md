@@ -10,11 +10,13 @@
 [USBDriver]: https://github.com/pdtechvn/jf4418/wiki/USBDriver
 
 #[**Getting Start**](https://github.com/pdtechvn/jf4418/wiki)
+* [Very First Start][VeryFirstStart]
 * [Environment Setting][EvironmentSetting]
 * [Install Prebuilt Image][InstallPrebuiltImage]
 * [Install From Buildroot Source][InstallFromBuildrootSource]
 * [Booting The Linux][BootingTheLinux]
 
+[VeryFirstStart]: https://github.com/pdtechvn/jf4418/wiki/VeryFirstStart
 [EvironmentSetting]: https://github.com/pdtechvn/jf4418/wiki/EnvironmentSetting
 [InstallPrebuiltImage]: https://github.com/pdtechvn/jf4418/wiki/InstallPrebuiltImage 
 [InstallFromBuildrootSource]: https://github.com/pdtechvn/jf4418/wiki/InstallFromBuildRootSource
