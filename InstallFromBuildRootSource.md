@@ -60,4 +60,5 @@ Insert uSD card into PC, we'll have device name such as /dev/sdx (x should be b,
 
 Then wait for install process complete
 
+When done, insert micro SD card into JF4418 micro SD card socket, power on the board and follow [Booting The Linux](https://github.com/pdtechvn/jf4418/wiki/BootingTheLinux) to bring up Linux system on JF4418.
   
