@@ -12,7 +12,7 @@ Update Ubuntu and install some necessary software packages
 <details>
     <summary>sudo apt-get update</summary><p>
 ```diff
-+ Run this command to update package of your PC Linux
++ Run this command to update software package pool for your PC Linux
 ``` 
 </details>
 
