@@ -20,7 +20,7 @@ init=/sbin/init systemd.show_status=false g_ether.host_addr =82:cf:ce:fa:44:18 l
 </details>
 
 <details>
-    <summarysave</summary><p>
+    <summary>save</summary><p>
 ```diff
 + After running setenv command, the contain of new u-boot environment variables are stored into RAM, if we reset or power off the board these new environment variables maybe lost.
 + Run this command to save u-boot environment variables into SD card so that the new environment variables won't be lost event we reset or power off the board. 
