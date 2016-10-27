@@ -9,3 +9,25 @@ bellow steps
 + Run this command to download the necessary script, Linux image from github server.
 ``` 
 </details>
+
+<details>
+    <summary>cd prebuilt/buildroot</summary><p>
+```diff
++ Goto prebuilt image directory.
+``` 
+</details>
+
+Insert micro SD card into host PC, suppose we have device node /dev/sdc, run the bellow script to copy Linux image 
+into micro SD card. 
+
+<details>
+    <summary>sudo ./fusing.sh /dev/sdc</summary><p>
+```diff
++ This command does the following steps :
++ Erase disk partition if any
++ Make two partitions includes FAT32 and EXT4 to store uImage and Linux rootfs accordingly.
++ Copy uImage into partition 1 (FAT32)
++ Copy rootfs into partition 2 (EXT4) 
+``` 
+</details>
+
