@@ -5,7 +5,7 @@
 * [Schematic][Schematic]
 * [USB Driver][USBDriver]
 
-[UserManual]: https://github.com/pdtechvn/jf4418/raw/master/document/JF4418_DevBoard_User_Guide_v1.0.pdf
+[UserManual]: https://github.com/pdtechvn/jf4418/wiki/UserManual
 [Schematic]: https://github.com/pdtechvn/jf4418/raw/master/document/JF4418_REVB_Schematic.pdf
 [USBDriver]: https://github.com/pdtechvn/jf4418/wiki/USBDriver
 
