@@ -20,6 +20,12 @@ Update Ubuntu and install some necessary software packages
 
 <details>
     <summary> sudo apt-get update</summary>
+
+```diff
++ this will be highlighted in green
+- this will be highlighted in red
+```
+
 </details>
 
 
