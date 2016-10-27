@@ -1,5 +1,3 @@
-### BOOTING THE LINUX ###
-
 ##  FIRST BOOT SETTINGS  ##
 
 To boot the Linux, we need to configure u-boot parameters such as bootcmd, bootargs ...
