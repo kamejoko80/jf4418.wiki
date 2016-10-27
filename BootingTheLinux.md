@@ -31,14 +31,12 @@ init=/sbin/init systemd.show_status=false g_ether.host_addr=82:cf:ce:fa:44:18 lc
 ``` 
 </details>
 
-```
 <details>
     <summary>reset</summary><p>
 ```diff
 + This is software reset of u-boot, by using it we don't have to power off/on or press reset button of the board. 
 ``` 
 </details>
-```
 
 After reset, Linux system will boot up and requests user login on UART console as bellow
 
