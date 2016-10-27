@@ -2,7 +2,11 @@
 
 ##  FIRST BOOT SETTINGS  ##
 
-To boot the Linux, we need to configure u-boot parameters such as bootcmd, bootargs… Insert micro SD into micro SD card socket on JF4418, after power on, the board runs u-boot with console prompt s5p4418#, run the bellow commands to set up u-boot environment variables
+To boot the Linux, we need to configure u-boot parameters such as bootcmd, bootargs ...
+
+**Note: We do this steps just onetime right after installing Linux image into micro SD card. **
+
+Insert micro SD into micro SD card socket on JF4418, after power on, the board runs u-boot with console prompt s5p4418#, run the bellow commands to set up u-boot environment variables
 
 <details>
     <summary>s5p4418# setenv bootcmd 'fatload mmc 0:1 0x48000000 uImage; bootm 0x48000000'</summary><p>
@@ -24,6 +28,13 @@ init=/sbin/init systemd.show_status=false g_ether.host_addr =82:cf:ce:fa:44:18 l
 ```diff
 + After running setenv command, the contain of new u-boot environment variables are stored into RAM, if we reset or power off the board these new environment variables maybe lost.
 + Run this command to save u-boot environment variables into SD card so that the new environment variables won't be lost event we reset or power off the board. 
+``` 
+</details>
+
+<details>
+    <summary>reset</summary><p>
+```diff
++ This is software reset of u-boot, by using it we don't have to power off/on or press reset button of the board. 
 ``` 
 </details>
     
