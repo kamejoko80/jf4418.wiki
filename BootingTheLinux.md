@@ -44,4 +44,14 @@ After reset, Linux system will boot up and requests user login on UART console a
 Welcome to Buildroot
 buildroot login:
 ```
+
+User name is root with no password.
+ 
+**When use SSH console, we must create password for user account**  
+
+```
+# passwd  
+Changing password for root 
+New password: 
+```
     
