@@ -15,16 +15,15 @@ Update Ubuntu and install some necessary software packages
 ```
 
 ```diff
-  + Run this command to update package of your PC Linux.
++ Run this command to update package of your PC Linux
 ```
+
+
 
 <details>
     <summary> sudo apt-get update</summary>
-
-```diff
-+ this will be highlighted in green
-- this will be highlighted in red
-```
+    
+    Run this command to update package of your PC Linux 
 
 </details>
 
