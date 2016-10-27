@@ -11,7 +11,7 @@ bellow steps
 </details>
 
 <details>
-    <summary>cd prebuilt/buildroot</summary><p>
+    <summary>cd jf4418/prebuilt/buildroot</summary><p>
 ```diff
 + Goto prebuilt image directory.
 ``` 
