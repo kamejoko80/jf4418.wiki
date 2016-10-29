@@ -41,7 +41,7 @@
 
 [NetBeanCrossCompilationIDE]: https://github.com/pdtechvn/jf4418/wiki
 [StandardGNUSoftware]: https://github.com/pdtechvn/jf4418/wiki
-[QTApplicationDevelopment]: https://github.com/pdtechvn/jf4418/wiki
+[QTApplication]: https://github.com/pdtechvn/jf4418/wiki
 
 #[**Android**](https://github.com/pdtechvn/jf4418/wiki)
 * [Build Android][BuildAndroid]
