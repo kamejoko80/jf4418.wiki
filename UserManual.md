@@ -66,4 +66,15 @@ JF4418 board dimension (mm) as the following image
 
 <img src="https://github.com/pdtechvn/jf4418/raw/master/images/IOHeader.jpg" width="600">
 
+
+# 2. SOFTWARE INSTALLATION GUIDE
+## 2.1 DISK PARTITION INFORMATION
+
+JF4418 can boot Linux via micro SC card, partition of disk drive as bellow table
+
+| Partition | File System Format | content      |
+|-----------|:------------------:|-------------:|
+| 0         |  FAT32             | uImage       |
+| 1         |  EXT4              | Linux rootfs |
+
 [**CLICK HERE FOR PDF VERSION OF THIS DOCUMENT**](https://github.com/pdtechvn/jf4418/raw/master/document/JF4418_DevBoard_User_Guide_v1.0.pdf)
