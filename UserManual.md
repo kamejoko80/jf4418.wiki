@@ -73,7 +73,7 @@ JF4418 board dimension (mm) as the following image
 JF4418 can boot Linux via micro SC card, partition of disk drive as bellow table
 
 | Partition | File System Format | content      |
-|-----------|:------------------:|-------------:|
+|-----------|--------------------|--------------|
 | 0         |  FAT32             | uImage       |
 | 1         |  EXT4              | Linux rootfs |
 
