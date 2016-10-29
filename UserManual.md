@@ -65,3 +65,5 @@ JF4418 board dimension (mm) as the following image
 * DC5V is 5V over voltage protected output, maximum current ~3.4A depends on IRML6401 MOSFET.  
 
 <img src="https://github.com/pdtechvn/jf4418/raw/master/images/IOHeader.jpg" width="600">
+
+[**CLICK HERE FOR PDF VERSION OF THIS DOCUMENT**](https://github.com/pdtechvn/jf4418/raw/master/document/JF4418_DevBoard_User_Guide_v1.0.pdf)
