@@ -29,19 +29,32 @@
 
 #[**Linux Kernel**](https://github.com/pdtechvn/jf4418/wiki)
 * [Linux-3.4.x][Linux-3.4.x]
-* [Kernel Driver Development][KernelDriverDevelopment]
+* [Kernel Driver][KernelDriver]
 
 [Linux-3.4.x]: https://github.com/pdtechvn/jf4418/wiki
-[KernelDriverDevelopment]: https://github.com/pdtechvn/jf4418/wiki
+[KernelDriver]: https://github.com/pdtechvn/jf4418/wiki
 
 #[**Linux Application**](https://github.com/pdtechvn/jf4418/wiki)
 * [NetBean Cross Compilation IDE][NetBeanCrossCompilationIDE]
 * [Standard GNU Software][StandardGNUSoftware]
-* [QT Application Development][QTApplicationDevelopment]
+* [QT Application][QTApplication]
 
 [NetBeanCrossCompilationIDE]: https://github.com/pdtechvn/jf4418/wiki
 [StandardGNUSoftware]: https://github.com/pdtechvn/jf4418/wiki
 [QTApplicationDevelopment]: https://github.com/pdtechvn/jf4418/wiki
 
- 
+#[**Android**](https://github.com/pdtechvn/jf4418/wiki)
+* [Build Android][BuildAndroid]
+* [Android SDK][AndroidSDK]
+* [Android JNI][AndroidJNI]
 
+[BuildAndroid]: https://github.com/pdtechvn/jf4418/wiki
+[AndroidSDK]: https://github.com/pdtechvn/jf4418/wiki
+[AndroidJNI]: https://github.com/pdtechvn/jf4418/wiki 
+
+#[**RTOS**](https://github.com/pdtechvn/jf4418/wiki)
+* [FreeRTOS][FreeRTOS]
+* [OSEK][OSEK]
+
+[FreeRTOS]: https://github.com/pdtechvn/jf4418/wiki
+[OSEK]: https://github.com/pdtechvn/jf4418/wiki
