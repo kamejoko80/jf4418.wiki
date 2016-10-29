@@ -35,11 +35,11 @@
 [KernelDriver]: https://github.com/pdtechvn/jf4418/wiki
 
 #[**Linux Application**](https://github.com/pdtechvn/jf4418/wiki)
-* [NetBean Cross Compilation IDE][NetBeanCrossCompilationIDE]
+* [NetBean Cross-Compiler IDE][NetBeanCrossCompilerIDE]
 * [Standard GNU Software][StandardGNUSoftware]
 * [QT Application][QTApplication]
 
-[NetBeanCrossCompilationIDE]: https://github.com/pdtechvn/jf4418/wiki
+[NetBeanCrossCompilerIDE]: https://github.com/pdtechvn/jf4418/wiki
 [StandardGNUSoftware]: https://github.com/pdtechvn/jf4418/wiki
 [QTApplication]: https://github.com/pdtechvn/jf4418/wiki
 
