@@ -77,7 +77,7 @@ JF4418 can boot Linux via micro SC card, partition of disk drive as bellow table
 | 0         |  FAT32             | uImage       |
 | 1         |  EXT4              | Linux rootfs |
 
-[Please read this firt for device connection detail]() 
+[Please read this for device connection detail]() 
 
 ## 2.2 BUILD ENVIRONMENT REQUIREMENT
 
