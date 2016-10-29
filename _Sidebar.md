@@ -36,11 +36,11 @@
 
 #[**Linux Application**](https://github.com/pdtechvn/jf4418/wiki)
 * [NetBean Cross Compilation IDE][NetBeanCrossCompilationIDE]
-* [Standard GNU Software Package][StandardGNUSoftwarePackage]
+* [Standard GNU Software][StandardGNUSoftware]
 * [QT Application Development][QTApplicationDevelopment]
 
 [NetBeanCrossCompilationIDE]: https://github.com/pdtechvn/jf4418/wiki
-[StandardGNUSoftwarePackage]: https://github.com/pdtechvn/jf4418/wiki
+[StandardGNUSoftware]: https://github.com/pdtechvn/jf4418/wiki
 [QTApplicationDevelopment]: https://github.com/pdtechvn/jf4418/wiki
 
  
