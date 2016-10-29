@@ -81,4 +81,12 @@ JF4418 can boot Linux via micro SC card, partition of disk drive as bellow table
 
 [Goto Environment Setting for more detail](https://github.com/pdtechvn/jf4418/wiki/EnvironmentSetting)
 
+## 2.3 INSTALL LINUX FROM PREBUILT IMAGE
+
+[Goto Install Prebuilt Image for more detail](https://github.com/pdtechvn/jf4418/wiki/InstallPrebuiltImage)
+
+## 2.4 INSTALL LINUX FROM SOURCE CODE
+
+[Goto Install From Buildroot Source for more detail](https://github.com/pdtechvn/jf4418/wiki/InstallFromBuildRootSource)
+
 [**CLICK HERE FOR PDF VERSION OF THIS DOCUMENT**](https://github.com/pdtechvn/jf4418/raw/master/document/JF4418_DevBoard_User_Guide_v1.0.pdf)
