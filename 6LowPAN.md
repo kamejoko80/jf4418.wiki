@@ -51,3 +51,17 @@ Then save kernel configuration file and recompile kernel again :
 ``` 
 
 ## 2.3 BUILDROOT CONFIGURATION
+
+We need some user program such as iz, ping6... to setting 6lowPAN network device, with buildroot we can do as bellow steps
+
+```
+Goto buildroot folder :
+# cd buildroot
+# make menuconfig
+Navigate to
+  Target packages --->
+    Networking applications --->
+Then select options as bellow image :
+``` 
+
+![](https://github.com/pdtechvn/jf4418/raw/master/images/BuildRootAppConfig_01.jpg) 
