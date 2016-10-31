@@ -19,7 +19,7 @@
 
 About MRF24J40MA
 
-<img src="https://github.com/pdtechvn/jf4418/raw/master/images/MRF24J40MA.jpg" width="50">
+<img src="https://github.com/pdtechvn/jf4418/raw/master/images/MRF24J40MA.jpg" width="100">
 
 Hardware connection as bellow image
 
