@@ -56,8 +56,8 @@
 * [6LowPAN][6LowPAN]
 * [Edge Gateway][EdgeGateway]
 
-[6LowPAN]: https://github.com/pdtechvn/jf4418/6LowPAN
-[EdgeGateway]: https://github.com/pdtechvn/jf4418/EdgeGateway
+[6LowPAN]: https://github.com/pdtechvn/jf4418/wiki/6LowPAN
+[EdgeGateway]: https://github.com/pdtechvn/jf4418/wiki/EdgeGateway
 
 #[**RTOS**](https://github.com/pdtechvn/jf4418/wiki)
 * [FreeRTOS][FreeRTOS]
