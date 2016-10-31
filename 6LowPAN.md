@@ -1,11 +1,11 @@
 # 1. 6LOWPAN WITH JF4418
-## 1.1 INTRODUCTION
+## 1.1 Introduction
 
 6LoWPAN (IPv6 over Low-Power Wireless Personal Area Networks), is a wireless mesh network with low-power, where every node have its own IPv6 address, which allows it to connect directly with the Internet using open standards. With 6LoWPAN, it’s possible to connect more things to the cloud. This technology is great option to use it with IoT (Internet of Things) applications.
 
 ![](https://github.com/pdtechvn/jf4418/raw/master/images/6LowPANNetwork.png)
 
-## 1.2 6LOWPAN IN LINUX
+## 1.2 6LowPAN In Linux
 
 * Firstly the project is called Linux ZigBee (which is admittedly a confusing name, considering that it does not implement ZigBee itself for the aforementioned licensing reasons) is the epicenter for both 802.15.4 and 6LoWPAN support.
 
@@ -15,9 +15,9 @@
 
 # 2. IMPLEMENTATION
 
-## 2.1 HARDWARE CONNECTION
+## 2.1 Hardware Connection
 
-## 2.2 LINUX KERNEL CONFIGURATION
+## 2.2 Linux Kernel Configuration
 
 To build 6LowPAN stack for Linux we follow the bellow steps
 
@@ -54,7 +54,7 @@ Then save kernel configuration file and recompile kernel again :
 # make uImage 
 ``` 
 
-## 2.3 BUILDROOT CONFIGURATION
+## 2.3 Buildroot Configuration
 
 We need some user program such as iz, ping6... to setting 6lowPAN network device, with buildroot we can do as bellow steps
 
