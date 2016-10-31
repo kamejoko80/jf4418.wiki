@@ -72,3 +72,17 @@ Then select options as bellow image :
 ``` 
 
 ![](https://github.com/pdtechvn/jf4418/raw/master/images/BuildRootAppConfig_01.jpg) 
+
+```
+Enable ping6 under busybox menuconfig :
+
+# cd buildroot
+# make busybox-menuconfig
+
+Navigate to
+  Networking Ultilities --->
+
+Then select options as bellow image :
+``` 
+
+![](https://github.com/pdtechvn/jf4418/raw/master/images/BuildRootAppConfig_02.jpg) 
