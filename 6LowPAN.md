@@ -14,4 +14,24 @@
 * Unser program is maintained under http://wpan.cakelab.org/
 
 # 2. IMPLEMENTATION
+
 ## 2.1 HARDWARE CONNECTION
+
+## 2.2 LINUX KERNEL CONFIGURATION
+
+To build 6LowPAN stack for Linux, we need to configure and recompile the kernel source again, see the following steps
+
+```
+# export ARCH=arm 
+# export CROSS_COMPILE=arm-cortexa9-linux-gnueabihf- 
+# make jf4418_linux_defconfig
+# make menuconfig 
+``` 
+
+```
+To enable IEEE 802.15.04 LowPAN stack, navigate to :
+[*] Networking support --->
+       Networking options --->
+``` 
+
+## 2.3 BUILDROOT CONFIGURATION
