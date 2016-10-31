@@ -28,8 +28,10 @@ To build 6LowPAN stack for Linux we follow the bellow steps
 # make menuconfig 
 
 To enable IEEE 802.15.04 LowPAN stack, navigate to :
+
 [*] Networking support --->
        Networking options --->
+
 Then select options as bellow image :
 ``` 
 
@@ -37,9 +39,11 @@ Then select options as bellow image :
 
 ```
 To enable MRF24J40 driver, navigate to :
+
     Device Drivers --->
        [*] Network device support --->
-           <*> IEEE 802.15.4 drivers ---> 
+           <*> IEEE 802.15.4 drivers --->
+ 
 Then select options as bellow image :
 ``` 
 
@@ -56,11 +60,14 @@ We need some user program such as iz, ping6... to setting 6lowPAN network device
 
 ```
 Goto buildroot folder :
+
 # cd buildroot
 # make menuconfig
+
 Navigate to
   Target packages --->
     Networking applications --->
+
 Then select options as bellow image :
 ``` 
 
