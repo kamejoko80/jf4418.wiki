@@ -23,16 +23,16 @@
 [BootingTheLinux]: https://github.com/pdtechvn/jf4418/wiki/BootingTheLinux
 
 #[**Bootloader**](https://github.com/pdtechvn/jf4418/wiki)
-* [U-Boot][U-Boot]
+* [U-Boot][UBoot]
 
-[U-Boot]: https://github.com/pdtechvn/jf4418/wiki
+[UBoot]: https://github.com/pdtechvn/jf4418/UBoot
 
 #[**Linux Kernel**](https://github.com/pdtechvn/jf4418/wiki)
 * [Linux-3.4.x][Linux-3.4.x]
 * [Kernel Driver][KernelDriver]
 
-[Linux-3.4.x]: https://github.com/pdtechvn/jf4418/wiki
-[KernelDriver]: https://github.com/pdtechvn/jf4418/wiki
+[Linux-3.4.x]: https://github.com/pdtechvn/jf4418/Linux-3.4.x
+[KernelDriver]: https://github.com/pdtechvn/jf4418/KernelDriver
 
 #[**Linux Application**](https://github.com/pdtechvn/jf4418/wiki)
 * [NetBean Cross-Compiler IDE][NetBeanCrossCompilerIDE]
@@ -51,6 +51,13 @@
 [BuildAndroid]: https://github.com/pdtechvn/jf4418/wiki
 [AndroidSDK]: https://github.com/pdtechvn/jf4418/wiki
 [AndroidJNI]: https://github.com/pdtechvn/jf4418/wiki 
+
+#[**IoT Corner**](https://github.com/pdtechvn/jf4418/wiki)
+* [6LowPAN][6LowPAN]
+* [Edge Gateway][EdgeGateway]
+
+[6LowPAN]: https://github.com/pdtechvn/jf4418/6LowPAN
+[EdgeGateway]: https://github.com/pdtechvn/jf4418/EdgeGateway
 
 #[**RTOS**](https://github.com/pdtechvn/jf4418/wiki)
 * [FreeRTOS][FreeRTOS]
