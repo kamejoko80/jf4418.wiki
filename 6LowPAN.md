@@ -26,12 +26,14 @@ To build 6LowPAN stack for Linux, we need to configure and recompile the kernel 
 # export CROSS_COMPILE=arm-cortexa9-linux-gnueabihf- 
 # make jf4418_linux_defconfig
 # make menuconfig 
-``` 
 
-```
 To enable IEEE 802.15.04 LowPAN stack, navigate to :
 [*] Networking support --->
        Networking options --->
+Then select options as bellow image :
 ``` 
+
+![](https://github.com/pdtechvn/jf4418/raw/master/images/Kernel6LowPANConfig_01.jpg)
+
 
 ## 2.3 BUILDROOT CONFIGURATION
