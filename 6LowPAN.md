@@ -17,9 +17,27 @@
 
 ## 2.1 Hardware Connection
 
-About MRF24J40MA
+MRF24J40MA Features
 
 <img src="https://github.com/pdtechvn/jf4418/raw/master/images/MRF24J40MA.jpg" width="100">
+
+* 2.4GHz IEEE 802.15.4 Transceiver module supports ZigBee™, MiWi™, and MiWi P2P protocols
+
+* FCC (USA), IC (Canade), ETSI (Europe) Certified
+
+* Integrated PCB Antenna with simple four-wire SPI interface to PIC® microcontroller
+
+* Low current consumption (Tx 23mA, Rx 19mA, Sleep 2uA)
+
+* Hardware CSMA-CA Mechanism
+
+* Automatic ACK response
+
+* Hardware security engine (AES-128)
+
+* Automatic packet retransmit capable
+
+* Surface Mountable
 
 Hardware connection as bellow image
 
