@@ -17,7 +17,7 @@
 
 ## 2.1 Hardware Connection
 
-MRF24J40MA Features
+**MRF24J40MA Features**
 
 <img src="https://github.com/pdtechvn/jf4418/raw/master/images/MRF24J40MA.jpg" width="100">
 
@@ -39,7 +39,7 @@ MRF24J40MA Features
 
 * Surface Mountable
 
-Hardware connection as bellow image
+**Hardware connection as bellow image**
 
 ![](https://github.com/pdtechvn/jf4418/raw/master/images/6LowPANConnection.png)
 
