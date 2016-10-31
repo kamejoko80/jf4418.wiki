@@ -19,7 +19,7 @@
 
 ## 2.2 LINUX KERNEL CONFIGURATION
 
-To build 6LowPAN stack for Linux, we need to configure and recompile the kernel source again, see the following steps
+To build 6LowPAN stack for Linux we follow the bellow steps
 
 ```
 # export ARCH=arm 
