@@ -35,5 +35,19 @@ Then select options as bellow image :
 
 ![](https://github.com/pdtechvn/jf4418/raw/master/images/Kernel6LowPANConfig_01.jpg)
 
+```
+To enable MRF24J40 driver, navigate to :
+    Device Drivers --->
+       [*] Network device support --->
+           <*> IEEE 802.15.4 drivers ---> 
+Then select options as bellow image :
+``` 
+
+![](https://github.com/pdtechvn/jf4418/raw/master/images/Kernel6LowPANConfig_02.jpg)
+
+```
+Then save kernel configuration file and recompile kernel again :
+# make uImage 
+``` 
 
 ## 2.3 BUILDROOT CONFIGURATION
