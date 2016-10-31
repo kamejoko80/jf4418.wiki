@@ -17,6 +17,14 @@
 
 ## 2.1 Hardware Connection
 
+About MRF24J40MA
+
+![](https://github.com/pdtechvn/jf4418/raw/master/images/MRF24J40MA.jpg)
+
+Hardware connection as bellow image
+
+![](https://github.com/pdtechvn/jf4418/raw/master/images/6LowPANConnection.png)
+
 ## 2.2 Linux Kernel Configuration
 
 To build 6LowPAN stack for Linux we follow the bellow steps
