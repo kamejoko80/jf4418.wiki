@@ -86,3 +86,33 @@ Then select options as bellow image :
 ``` 
 
 ![](https://github.com/pdtechvn/jf4418/raw/master/images/BuildRootAppConfig_02.jpg) 
+
+# 3. DEMO
+
+## 3.1 Testing MRF24J40 Hardware
+
+We need two boards JF4418 and MRF24J40 to test the RF connection
+
+```
+On device 1 run :
+
+# iz add wpan-phy0
+Registered new device ('wpan0') on phy wpan-phy0
+# iz set wpan0 777 8001 11
+# ifconfig wpan0 up
+# izchat 777 8001 8002
+> hello JF4418
+how are you ? 
+``` 
+
+```
+On device 2 run :
+
+# iz add wpan-phy0
+Registered new device ('wpan0') on phy wpan-phy0
+# iz set wpan0 777 8002 11
+# ifconfig wpan0 up
+# izchat 777 8002 8001
+hello JF4418
+how are you ? 
+``` 
