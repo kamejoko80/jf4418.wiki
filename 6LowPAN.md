@@ -115,4 +115,42 @@ Registered new device ('wpan0') on phy wpan-phy0
 # izchat 777 8002 8001
 hello JF4418
 how are you ? 
-``` 
+```
+
+## 3.2 Testing IPV6 Connection
+
+```
+On device 1 run :
+
+# iz add wpan-phy0
+# ip link set wpan0 address a0:0:0:0:0:0:0:1
+# iz set wpan0 777 8001 11
+# ifconfig wpan0 up
+# ip link add link  wpan0 name lowpan0 type lowpan
+# ip link set lowpan0 address a0:0:0:0:0:0:0:1
+# ip -6 addr add 2001:0db8:0:f101::1/64 dev lowpan0
+# ifconfig lowpan0 up
+```
+
+```
+On device 2 run :
+
+# iz add wpan-phy0
+# ip link set wpan0 address a0:0:0:0:0:0:0:2
+# iz set wpan0 777 8002 11
+# ifconfig wpan0 up
+# ip link add link  wpan0 name lowpan0 type lowpan
+# ip link set lowpan0 address a0:0:0:0:0:0:0:2
+# ip -6 addr add 2001:0db8:0:f101::2/64 dev lowpan0
+# ifconfig lowpan0 up
+```
+
+```
+On device 1 we can ping device 2:
+# ping6 2001:0db8:0:f101::2
+PING 2001:0db8:0:f101::2 (2001:db8:0:f101::2): 56 data bytes
+64 bytes from 2001:db8:0:f101::2: seq=0 ttl=64 time=18.159 ms
+64 bytes from 2001:db8:0:f101::2: seq=1 ttl=64 time=17.818 ms
+64 bytes from 2001:db8:0:f101::2: seq=2 ttl=64 time=19.033 ms
+```
+    
