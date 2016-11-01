@@ -53,7 +53,7 @@ To build 6LowPAN stack for Linux we follow the bellow steps
 # make jf4418_linux_defconfig
 # make menuconfig 
 
-To enable IEEE 802.15.04 LowPAN stack, navigate to :
+To enable IEEE 802.15.04 LowPAN stack, go to :
 
 [*] Networking support --->
        Networking options --->
