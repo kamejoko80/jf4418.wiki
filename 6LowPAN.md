@@ -11,7 +11,7 @@
 
 * First release in kernel 3.2 by Alexander Aring
 
-* Unser program is maintained under http://wpan.cakelab.org/
+* User program is maintained under http://wpan.cakelab.org/
 
 # 2. IMPLEMENTATION
 
@@ -64,7 +64,7 @@ Then select options as bellow image :
 ![](https://github.com/pdtechvn/jf4418/raw/master/images/Kernel6LowPANConfig_01.jpg)
 
 ```
-To enable MRF24J40 driver, navigate to :
+To enable MRF24J40 driver go to :
 
     Device Drivers --->
        [*] Network device support --->
@@ -82,7 +82,7 @@ Then save kernel configuration file and recompile kernel again :
 
 ## 2.3 Buildroot Configuration
 
-We need some user program such as iz, ping6... to setting 6lowPAN network device, with buildroot we can do as bellow steps
+We need some user program such as iz, ping6... to setup 6lowPAN network device, with buildroot we can do as bellow steps
 
 ```
 Goto buildroot folder :
@@ -90,7 +90,7 @@ Goto buildroot folder :
 # cd buildroot
 # make menuconfig
 
-Navigate to
+Select
   Target packages --->
     Networking applications --->
 
@@ -105,7 +105,7 @@ Enable ping6 under busybox menuconfig :
 # cd buildroot
 # make busybox-menuconfig
 
-Navigate to
+Go to
   Networking Ultilities --->
 
 Then select options as bellow image :
