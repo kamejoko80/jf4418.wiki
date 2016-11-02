@@ -45,10 +45,12 @@
 
 #[**Android**](https://github.com/pdtechvn/jf4418/wiki)
 * [Build Android][BuildAndroid]
+* [Build Android Tools][BuildAndroidTools]
 * [Android SDK][AndroidSDK]
 * [Android JNI][AndroidJNI]
 
 [BuildAndroid]: https://github.com/pdtechvn/jf4418/wiki
+[BuildAndroidTools]: https://github.com/pdtechvn/jf4418/wiki/BuildAndroidTools
 [AndroidSDK]: https://github.com/pdtechvn/jf4418/wiki
 [AndroidJNI]: https://github.com/pdtechvn/jf4418/wiki 
 
