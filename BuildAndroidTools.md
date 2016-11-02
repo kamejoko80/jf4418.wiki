@@ -1,7 +1,7 @@
 # 1. BUILD ANDROID TOOLS
 ## 1.1 Cross compile fastboot for Windows
 
-First change fastboot.c to support Linux kernel downloading, add new function load_image as bellow
+First change fastboot.c to support Linux kernel downloading, add new function load_image() as bellow
 
 ```
 void *load_image(const char *kernel, const char *ramdisk,
