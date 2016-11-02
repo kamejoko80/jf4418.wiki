@@ -1,7 +1,7 @@
 # 1. BUILD ANDROID TOOLS
 ## 1.1 Cross compile fastboot for Windows
 
-First change fastboot.c to support Linux kernel downloading, add new function load_image() as bellow
+The purpose is adding download feature into fastboot client so we can load the kernel uImage into DRAM and boot the Linux. This is useful for kernel development. First change fastboot.c to support Linux kernel downloading, add new function load_image() as bellow
 
 ```
 void *load_image(const char *kernel, const char *ramdisk,
