@@ -59,6 +59,8 @@ Ensure MinGW has been installed into Linux PC
 ```
 From Android root source folder
 ```
+# . build/envsetup.sh
+# lunch sdk-eng
 # cd system/core/fastboot
 # mma
 # m -j2 USE_MINGW=1 fastboot 
