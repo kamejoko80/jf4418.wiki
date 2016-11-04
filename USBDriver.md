@@ -4,3 +4,10 @@ Please download [Driver](http://prolificusa.com/files/PL2303_Prolific_DriverInst
 
 Visit this [link](http://prolificusa.com/portfolio/pl2303sa-usb-serial-bridge-controller/) for more information about PL2303SA USB2COM transceiver.
 
+```mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->E;
+```
