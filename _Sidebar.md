@@ -8,7 +8,7 @@
 
 [UserManual]: https://github.com/pdtechvn/jf4418/wiki/UserManual
 [Schematic]: https://github.com/pdtechvn/jf4418/raw/master/document/JF4418_Schematic_RevB.pdf
-[CPUHardwareReferenceManual]:https://github.com/pdtechvn/jf4418/raw/master/document/S5P4418_Users Manual.pdf 
+[CPUHardwareReferenceManual]: https://github.com/pdtechvn/jf4418/raw/master/document/S5P4418_Users Manual.pdf 
 [USBDriver]: https://github.com/pdtechvn/jf4418/wiki/USBDriver
 
 #[**Getting Start**](https://github.com/pdtechvn/jf4418/wiki)
