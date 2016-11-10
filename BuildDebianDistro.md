@@ -5,3 +5,24 @@ First of all we need to install the support packages into the pc
 ```
 # sudo apt-get install qemu-user-static debootstrap binfmt-support
 ```
+
+Next choose the version of Debian in this case we are building a wheezy image.
+
+```
+# targetdir=rootfs
+# distro=wheezy
+```
+
+Now we will build first stage of Debian rootfs
+
+```
+# mkdir $targetdir
+# sudo debootstrap --arch=armhf --foreign $distro $targetdir
+```
+
+Next copy the qemu-arm-static binary into the right place for the binfmt packages to find it and copy in resolv.conf from the host.
+
+```
+# sudo cp /usr/bin/qemu-arm-static $targetdir/usr/bin/
+# sudo cp /etc/resolv.conf $targetdir/etc
+```
