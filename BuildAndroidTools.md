@@ -69,3 +69,4 @@ From Android root source folder
 Image will be generated under out/host/windows-x86/bin
 
 You can download pre-built exe file at this [link](https://github.com/pdtechvn/jf4418/raw/master/tool/fastboot_pdtech.zip)
+ADB USB driver [link](https://github.com/pdtechvn/jf4418/raw/master/tool/latest_usb_driver_windows.zip) 
