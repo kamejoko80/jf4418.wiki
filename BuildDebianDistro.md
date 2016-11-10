@@ -45,3 +45,79 @@ Now we are setup the second stage of debootstrap needs to run install the packag
 ```
 # /debootstrap/debootstrap --second-stage
 ```
+
+Once the package installation has finished, setup some support files and apt configuration.
+
+```
+# cat <<EOT > /etc/apt/sources.list
+> deb http://ftp.uk.debian.org/debian $distro main contrib non-free
+> deb-src http://ftp.uk.debian.org/debian $distro main contrib non-free
+> deb http://ftp.uk.debian.org/debian $distro-updates main contrib non-free
+> deb-src http://ftp.uk.debian.org/debian $distro-updates main contrib non-free
+> deb http://security.debian.org/debian-security $distro/updates main contrib non-free
+> deb-src http://security.debian.org/debian-security $distro/updates main contrib non-free
+> EOT
+```
+
+Update Debian package database
+
+```
+apt-get update
+``` 
+
+set up locales dpkg scripts tend to complain otherwise, note in jessie you will also need to install the dialog package as well.
+
+```
+# apt-get install locales dialog
+# dpkg-reconfigure locales
+``` 
+
+Install some useful packages inside the chroot
+
+```
+# apt-get install openssh-server ntpdate
+``` 
+
+Set a root password so you can login
+
+```
+# passwd
+``` 
+
+Build a basic network interface file so that the board will DHCP on eth0
+
+```
+# echo <<EOT >> /etc/network/interfaces
+> allow-hotplug eth0
+> iface eth0 inet static
+>	address 192.168.1.254
+>	netmask 255.255.255.248
+>	gateway 192.168.1.1	
+> EOT
+```
+
+Set the hostname
+
+```
+# echo jf4418 > /etc/hostname
+``` 
+
+Enable the serial console, Debian sysvinit way
+
+```
+# echo T0:2345:respawn:/sbin/getty -L ttyAM0 115200 vt100 >> /etc/inittab
+``` 
+
+We are done inside the chroot, so quit the chroot shell
+
+```
+# exit
+``` 
+
+Tidy up the support files
+
+```
+# sudo rm $targetdir/etc/resolv.conf
+# sudo rm $targetdir/usr/bin/qemu-arm-static
+```
+
