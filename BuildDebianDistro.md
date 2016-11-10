@@ -1,4 +1,4 @@
-# How to create bare minimum Debian Wheezy rootfs from scratch
+# Create Debian Wheezy rootfs from scratch
 
 First of all we need to install the support packages into the pc
 
