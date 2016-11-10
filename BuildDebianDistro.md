@@ -121,3 +121,6 @@ Tidy up the support files
 # sudo rm $targetdir/usr/bin/qemu-arm-static
 ```
 
+Now we have Debian Wheezy root file system under rootfs folder. To deploy the Linux, copy file, folder inside rootfs into partition 2 of micro SD card (/dev/mmcblk0p2)
+
+
