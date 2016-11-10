@@ -17,12 +17,14 @@
 * [Install Prebuilt Image][InstallPrebuiltImage]
 * [Install From Buildroot Source][InstallFromBuildrootSource]
 * [Booting The Linux][BootingTheLinux]
+* [Build Debian Distro][BuildDebianDistro]
 
 [VeryFirstStart]: https://github.com/pdtechvn/jf4418/wiki/VeryFirstStart
 [EvironmentSetting]: https://github.com/pdtechvn/jf4418/wiki/EnvironmentSetting
 [InstallPrebuiltImage]: https://github.com/pdtechvn/jf4418/wiki/InstallPrebuiltImage 
 [InstallFromBuildrootSource]: https://github.com/pdtechvn/jf4418/wiki/InstallFromBuildRootSource
 [BootingTheLinux]: https://github.com/pdtechvn/jf4418/wiki/BootingTheLinux
+[BuildDebianDistro]: https://github.com/pdtechvn/jf4418/wiki/BuildDebianDistro
 
 #[**Bootloader**](https://github.com/pdtechvn/jf4418/wiki)
 * [U-Boot][UBoot]
