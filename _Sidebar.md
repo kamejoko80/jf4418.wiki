@@ -41,10 +41,12 @@
 #[**Linux Application**](https://github.com/pdtechvn/jf4418/wiki)
 * [NetBean Cross-Compiler IDE][NetBeanCrossCompilerIDE]
 * [Standard GNU Software][StandardGNUSoftware]
+* [GPIO Accessing][GPIOAccessing]
 * [QT Application][QTApplication]
 
 [NetBeanCrossCompilerIDE]: https://github.com/pdtechvn/jf4418/wiki
 [StandardGNUSoftware]: https://github.com/pdtechvn/jf4418/wiki
+[GPIOAccessing]: https://github.com/pdtechvn/jf4418/GPIOAccessing 
 [QTApplication]: https://github.com/pdtechvn/jf4418/wiki
 
 #[**Android**](https://github.com/pdtechvn/jf4418/wiki)
