@@ -35,6 +35,47 @@ The "export" attribute allows registering a GPIO interface, "ls /sys/class/gpio/
 
 ```
 # echo XX > /sys/class/gpio/export
-Then we have the new GPIO interface under sysfs : /sys/class/gpio/gpioXX, where XX is the GPIO number of the GPIO pin.
+Then we have the new GPIO interface under sysfs : 
+/sys/class/gpio/gpioXX, where XX is the GPIO number of the GPIO pin.
 ```
 
+Example, to enable GPIO LED2 (GPIOB11)
+
+```
+# echo 43 > /sys/class/gpio/export
+# ls /sys/class/gpio
+export       gpio43       gpiochip128  gpiochip32   gpiochip96
+gpio158      gpiochip0    gpiochip160  gpiochip64   unexport
+```
+
+we will see the new GPIO interface "gpio43" is created under "/sys/class/gpio"
+
+To set GPIO pin as output
+
+```
+# echo "out" > /sys/class/gpio/gpioXX/direction
+```
+
+To set GPIO pin as input
+
+```
+# echo "in" > /sys/class/gpio/gpioXX/direction
+```
+
+For example
+
+```
+# echo "out" > /sys/class/gpio/gpio43/direction
+```
+
+To set GPIO pin
+
+```
+# echo 1 > /sys/class/gpio/gpioXX/value
+```
+
+To clear GPIO pin
+
+```
+# echo 0 > /sys/class/gpio/gpioXX/value
+```
