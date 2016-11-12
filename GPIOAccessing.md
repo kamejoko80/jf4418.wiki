@@ -8,6 +8,7 @@ S5P4418 have 5 GPIO banks such as GPIOA, GPIOB, GPIOC, GPIOD and GPIOE, each ban
 
 ```
 GPIO number = 32*n + bit
+
 Where n indicates GPIO bank number as bellow :
 GPIOA : 0
 GPIOB : 1
