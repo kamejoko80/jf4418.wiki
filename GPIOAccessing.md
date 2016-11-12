@@ -85,6 +85,7 @@ For example
 ```
 # echo 1 > /sys/class/gpio/gpio43/value
 => Set GPIO pin to high, turn off LED2
+
 # echo 0 > /sys/class/gpio/gpio43/value
 => Set GPIO pin to low, turn off LED2
 ```
