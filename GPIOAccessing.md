@@ -30,5 +30,11 @@ Standard Linux kernel has inside a special interface allows to access to GPIO pi
 export       gpiochip0    gpiochip160  gpiochip64   unexport
 gpio158      gpiochip128  gpiochip32   gpiochip96
 ```
-  
+
+The "export" attribute allows registering a GPIO interface, "ls /sys/class/gpio/" command shows available GPIO interface such as gpiochip0, gpiochip160, gpiochip64... if there is no GPIO interface which we want to control so we can register the new GPIO interface as bellow command.
+
+```
+# echo XX > /sys/class/gpio/export
+Then we have the new GPIO interface under sysfs : /sys/class/gpio/gpioXX, where XX is the GPIO number of the GPIO pin.
+```
 
