@@ -1,6 +1,6 @@
 # How To Access JF4418 GPIO
 
-This guide shows how to access JF4418 GPIO via Linux command line or how to access GPIO from C program.
+This guide shows how to access JF4418 GPIO via Linux command line or how to access GPIO from a C program.
 
 ## GPIO Number
 
