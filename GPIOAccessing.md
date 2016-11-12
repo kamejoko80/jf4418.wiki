@@ -16,3 +16,10 @@ GPIOC : 2
 GPIOD : 3
 GPIOE : 4
 ``` 
+
+For example GPIO number of LED2 (GPIOB11) can be calculated as bellow
+
+GPIO number (LED2) = 32*1 + 11 = 43
+
+  
+
