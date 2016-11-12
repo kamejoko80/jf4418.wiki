@@ -21,5 +21,14 @@ For example GPIO number of LED2 (GPIOB11) can be calculated as bellow
 
 GPIO number (LED2) = 32*1 + 11 = 43
 
+## GPIO Command Lines
+
+Standard Linux kernel has inside a special interface allows to access to GPIO pins. After enabling GPIO driver in the Linux kernel, when running Linux there is an interface to allow working with GPIO which is at the following filesystem path "/sys/class/gpio/", we can check the available GPIO interface as bellow command
+
+```
+# ls /sys/class/gpio/
+export       gpiochip0    gpiochip160  gpiochip64   unexport
+gpio158      gpiochip128  gpiochip32   gpiochip96
+```
   
 
