@@ -46,7 +46,7 @@
 
 [NetBeanCrossCompilerIDE]: https://github.com/pdtechvn/jf4418/wiki
 [StandardGNUSoftware]: https://github.com/pdtechvn/jf4418/wiki
-[GPIOAccessing]: https://github.com/pdtechvn/jf4418/GPIOAccessing 
+[GPIOAccessing]: https://github.com/pdtechvn/jf4418//wiki/GPIOAccessing 
 [QTApplication]: https://github.com/pdtechvn/jf4418/wiki
 
 #[**Android**](https://github.com/pdtechvn/jf4418/wiki)
