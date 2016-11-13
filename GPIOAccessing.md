@@ -116,15 +116,24 @@ For example setting GPIOC7 as GPIO input and get it's pin status
 All these same operations can be made using a software application. Follow short lines of C code showing how the reproduce the same steps as above (remember to change XX with the GPIO number you want to use).
 
 ```c
-int fd;
-char buf[256]; 
-int gpio = XX;
+#include <stdio.h>
+#include <string.h>
+#include <stdlib.h>
+#include <sys/types.h>
+#include <sys/stat.h>
+#include <unistd.h>
+#include <fcntl.h>
 
-fd = open("/sys/class/gpio/export", O_WRONLY);
+int main(int argc, char *argv[])
+{
+  int fd;
+  char buf[256];
+  int gpio = 43;
 
-sprintf(buf, "%d", gpio); 
+  fd = open("/sys/class/gpio/export", O_WRONLY);
+  sprintf(buf, "%d", gpio);
+  write(fd, buf, strlen(buf));
+  close(fd);
+}
 
-write(fd, buf, strlen(buf));
-
-close(fd);
 ``` 
