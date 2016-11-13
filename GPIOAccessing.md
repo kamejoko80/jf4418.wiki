@@ -134,6 +134,8 @@ int main(int argc, char *argv[])
   sprintf(buf, "%d", gpio);
   write(fd, buf, strlen(buf));
   close(fd);
+
+  return 0;
 }
 
 ``` 
