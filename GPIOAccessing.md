@@ -209,7 +209,7 @@ close(fd);
 
 ## 4> LED Blinking Program Example 
 
-Let's build a C program which toggles the LED2 every 200 ms. First, take a look and know how to setup [GCC Cross Compiler](https://github.com/pdtechvn/jf4418/wiki/CrossCompiler).
+Let's build a C program which toggles the LED2 every 200 ms. First, take a look and know how to setup [GCC Cross Compiler](https://github.com/pdtechvn/jf4418/wiki/CrossCompiler) and how to compile a simple C program.
 
 Create a C program with named blinky.c as bellow : 
 
