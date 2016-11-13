@@ -89,3 +89,18 @@ For example
 # echo 0 > /sys/class/gpio/gpio43/value
 => Set GPIO pin to low, turn on LED2
 ```
+
+**To get GPIO input status**
+
+```
+cat /sys/class/gpio/gpioXX/value
+```
+
+For example setting GPIOC7 as GPIO input and get it's pin status
+
+```
+# echo 71 > /sys/class/gpio/export
+# echo "in" > /sys/class/gpio/gpio71/direction
+# cat /sys/class/gpio/gpio71/value
+0
+``` 
