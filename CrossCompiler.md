@@ -8,20 +8,20 @@ To build Linux application for JF4418 we can use GCC cross compiler which is gen
 
 After [compiling buildroot soure code](https://github.com/pdtechvn/jf4418/wiki/InstallFromBuildRootSource) GCC cross compiler will be generated under directory "buildroot/buildroot/output/host/usr", in order to use GCC cross compiler, we should follow the following steps
 
-```
-First we need to define GCC cross compiler location :
+First we need to define GCC cross compiler location
 
+```
 # cd buildroot/buildroot/output/host/usr/bin
 # export PATH=$PATH:$PWD
+```
 
 To check the above setting works or not, try the bellow command :
 
+```
 # arm-buildroot-linux-gnueabihf-gcc -v
-
-If there is no happened error, that mean our PATH setting up is completed 
 ```
 
-For example, let's compile the following simple hello.c program 
+If there is no happened error, that mean our PATH setting up is completed. For example, let's compile the following simple hello.c program 
 
 ```c
 
