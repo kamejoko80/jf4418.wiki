@@ -33,3 +33,10 @@ int main(int argc, char *argv[])
    return 0;
 }
 ```
+
+Build the program
+
+```
+# arm-buildroot-linux-gnueabihf-gcc hello.c -o hello
+```
+
