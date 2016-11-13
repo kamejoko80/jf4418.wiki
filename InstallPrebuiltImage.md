@@ -2,7 +2,7 @@
 
 # INSTALL USING WINDOWS PC
 
-For quick installation, just download a tool named Win32DiskImager and pre-built image as bellow steps 
+For quick installation, just download a tool named Win32DiskImager and Linux pre-built image as bellow steps 
 
 1> Download [Win32DiskImager-0.9.5-binary.zip](https://sourceforge.net/projects/win32diskimager/files/Archive/Win32DiskImager-0.9.5-binary.zip)
 
