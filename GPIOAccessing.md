@@ -111,7 +111,7 @@ All these same operations can be made using a software application. Follow short
 
 ```c
 int fd;
-char buf[MAX_BUF]; 
+char buf[256]; 
 int gpio = XX;
 
 fd = open("/sys/class/gpio/export", O_WRONLY);
