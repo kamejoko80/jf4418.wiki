@@ -50,7 +50,7 @@ gpio158      gpiochip0    gpiochip160  gpiochip64   unexport
 
 we will see the new GPIO interface "gpio43" is created under "/sys/class/gpio"
 
-To remove GPIO run the bellow command : 
+**To remove GPIO** 
 
 ```
 echo XX > /sys/class/gpio/unexport
