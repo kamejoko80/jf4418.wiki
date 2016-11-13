@@ -59,7 +59,7 @@ Ensure MinGW has been installed into Linux PC
 ```
 From Android root source folder
 
-```php 
+``` 
 # . build/envsetup.sh
 # lunch sdk-eng
 # cd system/core/fastboot
