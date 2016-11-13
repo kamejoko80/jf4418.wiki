@@ -104,3 +104,7 @@ For example setting GPIOC7 as GPIO input and get it's pin status
 # cat /sys/class/gpio/gpio71/value
 0
 ``` 
+
+## How User Programs Access GPIO
+
+ 
