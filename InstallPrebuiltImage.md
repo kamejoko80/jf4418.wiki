@@ -1,5 +1,15 @@
 ### INSTALL LINUX BY USING PREBUILT IMAGE ###
 
+# METHOD 1
+
+For quick installation, just download a tool named Win32DiskImager and pre-built image as bellow steps 
+
+1> Download [Win32DiskImager-0.9.5-binary.zip](https://sourceforge.net/projects/win32diskimager/files/Archive/Win32DiskImager-0.9.5-binary.zip)
+
+2> Download [jf4418_buildroot_qt_23102016.img](https://drive.google.com/file/d/0Bz5BlxpZNJ1nX1lpdlJZekhLZDQ/view?usp=sharing)
+
+# METHOD 2
+
 We can install Linux by using prebuilt image, not need to configure and build the source code, simply follow the 
 bellow steps
 
