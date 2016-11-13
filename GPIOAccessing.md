@@ -50,13 +50,13 @@ gpio158      gpiochip0    gpiochip160  gpiochip64   unexport
 
 we will see the new GPIO interface "gpio43" is created under "/sys/class/gpio"
 
-To set GPIO pin as output
+**To set GPIO pin as output**
 
 ```
 # echo "out" > /sys/class/gpio/gpioXX/direction
 ```
 
-To set GPIO pin as input
+**To set GPIO pin as input**
 
 ```
 # echo "in" > /sys/class/gpio/gpioXX/direction
@@ -68,13 +68,13 @@ For example
 # echo "out" > /sys/class/gpio/gpio43/direction
 ```
 
-To set GPIO pin
+**To set GPIO pin**
 
 ```
 # echo 1 > /sys/class/gpio/gpioXX/value
 ```
 
-To clear GPIO pin
+**To clear GPIO pin**
 
 ```
 # echo 0 > /sys/class/gpio/gpioXX/value
