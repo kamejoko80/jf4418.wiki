@@ -29,7 +29,7 @@ If there is no happened error, that mean our PATH setting up is completed. For e
 
 int main(int argc, char *argv[])
 {
-   printf("Hello\r\n");
+   printf("Hello JF4418\r\n");
    return 0;
 }
 ```
@@ -40,3 +40,9 @@ Build the program
 # arm-buildroot-linux-gnueabihf-gcc hello.c -o hello
 ```
 
+GCC will generate executable output file name "hello", to run the program, copy hello into JF4418 Linux and run the bellow command
+
+```
+# ./hello
+Hello JF4418
+```
