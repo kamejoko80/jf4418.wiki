@@ -137,3 +137,71 @@ int main(int argc, char *argv[])
 }
 
 ``` 
+
+Set the direction in the GPIO folder just created :
+
+```c
+
+sprintf(buf, "/sys/class/gpio/gpio%d/direction", gpio);
+
+fd = open(buf, O_WRONLY);
+
+// Set out direction
+write(fd, "out", 3); 
+// Set in direction
+write(fd, "in", 2); 
+
+close(fd);
+
+```
+
+In case of out direction set the value of GPIO :
+
+```c
+sprintf(buf, "/sys/class/gpio/gpio%d/value", gpio);
+
+fd = open(buf, O_WRONLY);
+
+// Set GPIO high status
+write(fd, "1", 1); 
+// Set GPIO low status 
+write(fd, "0", 1); 
+
+close(fd);
+```
+
+In case of in direction get the current value of GPIO :
+
+```c
+char value;
+
+sprintf(buf, "/sys/class/gpio/gpio%d/value", gpio);
+
+fd = open(buf, O_RDONLY);
+
+read(fd, &value, 1);
+
+if(value == '0')
+{ 
+     // Current GPIO status low
+}
+else
+{
+     // Current GPIO status high
+}
+
+close(fd);
+```
+
+Once finished free (unexport) the GPIO :
+
+```c
+fd = open("/sys/class/gpio/unexport", O_WRONLY);
+
+sprintf(buf, "%d", gpio);
+
+write(fd, buf, strlen(buf));
+
+close(fd);
+``` 
+
