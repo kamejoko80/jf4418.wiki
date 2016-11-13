@@ -107,4 +107,18 @@ For example setting GPIOC7 as GPIO input and get it's pin status
 
 ## How User Programs Access GPIO
 
- 
+All these same operations can be made using a software application. Follow short lines of C code showing how the reproduce the same steps as above (remember to change XX with the GPIO number you want to use).
+
+```c
+int fd;
+char buf[MAX_BUF]; 
+int gpio = XX;
+
+fd = open("/sys/class/gpio/export", O_WRONLY);
+
+sprintf(buf, "%d", gpio); 
+
+write(fd, buf, strlen(buf));
+
+close(fd);
+``` 
