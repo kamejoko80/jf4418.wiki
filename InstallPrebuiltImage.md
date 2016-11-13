@@ -1,6 +1,6 @@
-### INSTALL LINUX BY USING PREBUILT IMAGE ###
+# INSTALL LINUX BY USING PREBUILT IMAGE
 
-# INSTALL USING WINDOWS PC
+## A> INSTALL USING WINDOWS PC
 
 For quick installation, just download a tool named Win32DiskImager and Linux pre-built image as bellow steps 
 
@@ -16,7 +16,7 @@ For quick installation, just download a tool named Win32DiskImager and Linux pre
 
 After finishing the above steps we can boot up the Linux OS now. 
 
-# INSTALL BY USING LINUX PC
+## B> INSTALL BY USING LINUX PC
 
  Or we can install Linux by using pre-built image, not need to configure and build the source code, simply follow the 
 bellow steps
