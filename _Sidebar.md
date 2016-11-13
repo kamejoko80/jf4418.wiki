@@ -18,6 +18,7 @@
 * [Install From Buildroot Source][InstallFromBuildrootSource]
 * [Booting The Linux][BootingTheLinux]
 * [Build Debian Distro][BuildDebianDistro]
+* [Cross Compiler][CrossCompiler]
 
 [VeryFirstStart]: https://github.com/pdtechvn/jf4418/wiki/VeryFirstStart
 [EvironmentSetting]: https://github.com/pdtechvn/jf4418/wiki/EnvironmentSetting
@@ -25,6 +26,7 @@
 [InstallFromBuildrootSource]: https://github.com/pdtechvn/jf4418/wiki/InstallFromBuildRootSource
 [BootingTheLinux]: https://github.com/pdtechvn/jf4418/wiki/BootingTheLinux
 [BuildDebianDistro]: https://github.com/pdtechvn/jf4418/wiki/BuildDebianDistro
+[CrossCompiler]: https://github.com/pdtechvn/jf4418/wiki/CrossCompiler
 
 #[**Bootloader**](https://github.com/pdtechvn/jf4418/wiki)
 * [U-Boot][UBoot]
@@ -35,8 +37,8 @@
 * [Linux-3.4.x][Linux-3.4.x]
 * [Kernel Driver][KernelDriver]
 
-[Linux-3.4.x]: https://github.com/pdtechvn/jf4418/Linux-3.4.x
-[KernelDriver]: https://github.com/pdtechvn/jf4418/KernelDriver
+[Linux-3.4.x]: https://github.com/pdtechvn/jf4418/wiki/Linux-3.4.x
+[KernelDriver]: https://github.com/pdtechvn/jf4418/wiki/KernelDriver
 
 #[**Linux Application**](https://github.com/pdtechvn/jf4418/wiki)
 * [NetBean Cross-Compiler IDE][NetBeanCrossCompilerIDE]
@@ -44,10 +46,10 @@
 * [GPIO Accessing][GPIOAccessing]
 * [QT Application][QTApplication]
 
-[NetBeanCrossCompilerIDE]: https://github.com/pdtechvn/jf4418/wiki
-[StandardGNUSoftware]: https://github.com/pdtechvn/jf4418/wiki
+[NetBeanCrossCompilerIDE]: https://github.com/pdtechvn/jf4418/wiki/NetBeanCrossCompilerIDE
+[StandardGNUSoftware]: https://github.com/pdtechvn/jf4418/wiki/StandardGNUSoftware
 [GPIOAccessing]: https://github.com/pdtechvn/jf4418//wiki/GPIOAccessing 
-[QTApplication]: https://github.com/pdtechvn/jf4418/wiki
+[QTApplication]: https://github.com/pdtechvn/jf4418/wiki/QTApplication
 
 #[**Android**](https://github.com/pdtechvn/jf4418/wiki)
 * [Build Android][BuildAndroid]
@@ -55,10 +57,10 @@
 * [Android SDK][AndroidSDK]
 * [Android JNI][AndroidJNI]
 
-[BuildAndroid]: https://github.com/pdtechvn/jf4418/wiki
+[BuildAndroid]: https://github.com/pdtechvn/jf4418/wiki/BuildAndroid
 [BuildAndroidTools]: https://github.com/pdtechvn/jf4418/wiki/BuildAndroidTools
-[AndroidSDK]: https://github.com/pdtechvn/jf4418/wiki
-[AndroidJNI]: https://github.com/pdtechvn/jf4418/wiki 
+[AndroidSDK]: https://github.com/pdtechvn/jf4418/wiki/AndroidSDK
+[AndroidJNI]: https://github.com/pdtechvn/jf4418/wiki/AndroidJNI 
 
 #[**IoT Corner**](https://github.com/pdtechvn/jf4418/wiki)
 * [6LowPAN][6LowPAN]
@@ -71,5 +73,5 @@
 * [FreeRTOS][FreeRTOS]
 * [OSEK][OSEK]
 
-[FreeRTOS]: https://github.com/pdtechvn/jf4418/wiki
-[OSEK]: https://github.com/pdtechvn/jf4418/wiki
+[FreeRTOS]: https://github.com/pdtechvn/jf4418/wiki/FreeRTOS
+[OSEK]: https://github.com/pdtechvn/jf4418/wiki/OSEK
