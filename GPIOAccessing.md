@@ -128,7 +128,7 @@ int main(int argc, char *argv[])
 {
   int fd;
   char buf[256];
-  int gpio = 43;
+  int gpio = XX;
 
   fd = open("/sys/class/gpio/export", O_WRONLY);
   sprintf(buf, "%d", gpio);
