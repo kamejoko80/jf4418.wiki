@@ -1,6 +1,6 @@
 ### INSTALL LINUX BY USING PREBUILT IMAGE ###
 
-# METHOD 1
+# INSTALL USING WINDOWS PC
 
 For quick installation, just download a tool named Win32DiskImager and pre-built image as bellow steps 
 
@@ -8,9 +8,17 @@ For quick installation, just download a tool named Win32DiskImager and pre-built
 
 2> Download [jf4418_buildroot_qt_23102016.img](https://drive.google.com/file/d/0Bz5BlxpZNJ1nX1lpdlJZekhLZDQ/view?usp=sharing)
 
-# METHOD 2
+3> Extract Win32DiskImager-0.9.5-binary.zip and run Win32DiskImager.exe
 
-We can install Linux by using prebuilt image, not need to configure and build the source code, simply follow the 
+4> Select uSD card drive and browse to jf4418_buildroot_qt_23102016.img directory.
+
+5> Press Write button to install pre-built image into the uSD card.
+
+After finishing the above steps we can boot up the Linux OS now. 
+
+# INSTALL BY USING LINUX PC
+
+ Or we can install Linux by using pre-built image, not need to configure and build the source code, simply follow the 
 bellow steps
 
 <details>
