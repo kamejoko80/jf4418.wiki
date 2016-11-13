@@ -68,7 +68,7 @@ To check the above setting works or not, try the bellow command :
 
 If there is no happened error, that mean our PATH setting up is completed.
 
-Build the program 
+Build hello.c program 
 
 ```
 # arm-cortexa9-linux-gnueabihf-gcc hello.c -o hello
