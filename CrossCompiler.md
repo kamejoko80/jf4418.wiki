@@ -23,7 +23,7 @@ If there is no happened error, that mean our PATH setting up is completed
 
 For example, let's compile the following simple hello.c program 
 
-```javascript
+```c
 
 #include <stdio.h>
 
