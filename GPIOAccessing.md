@@ -208,3 +208,76 @@ close(fd);
 ``` 
 
 ## 4> LED Blinking Program Example 
+
+Let's build a C program which toggles the LED2 every 200 ms. First take a look and know how to setup [GCC Cross Compiler](https://github.com/pdtechvn/jf4418/wiki/CrossCompiler).
+
+Create a C program with named blinky.c as bellow : 
+
+```c
+#include <stdio.h>
+#include <string.h>
+#include <stdlib.h>
+#include <sys/types.h>
+#include <sys/stat.h>
+#include <unistd.h>
+#include <fcntl.h>
+#include <unistd.h>
+
+int main(int argc, char *argv[])
+{
+  int fd;
+  char buf[256]; 
+  int gpio = 43;
+  
+  printf("JF4418 LED Blinking demo\r\n");
+  printf("Press CTRL+C to exit the program\r\n");
+
+  /* Export GPIO */
+  fd = open("/sys/class/gpio/export", O_WRONLY);
+  sprintf(buf, "%d", gpio); 
+  write(fd, buf, strlen(buf));
+  close(fd);
+  
+  /* Set DIR output */
+  sprintf(buf, "/sys/class/gpio/gpio%d/direction", gpio);
+  fd = open(buf, O_WRONLY);
+  write(fd, "out", 3);
+  close(fd);  
+
+  /* Control GPIO */
+  sprintf(buf, "/sys/class/gpio/gpio%d/value", gpio);
+  fd = open(buf, O_WRONLY);
+
+  while(1)
+  {
+    // Set GPIO high status
+    write(fd, "1", 1);
+    usleep(200000);
+    
+    // Set GPIO low status 
+    write(fd, "0", 1);
+    usleep(200000);
+  }    
+
+  close(fd);
+  
+  return 0;
+}
+``` 
+
+In Linux PC, run the bellow command to build the program : 
+
+```
+# arm-cortexa9-linux-gnueabihf-gcc blinky.c -o blinky
+```
+
+Then copy the executable image with named "blinky" into JF4418 Linux (we can copy this executable file via WinSCP tool). Try the following command to rung the program : 
+
+```
+# chmod a+x blinky
+# ./blinky
+JF4418 LED Blinking demo
+Press CTRL+C to exit the program
+```
+
+This program is runing a infinitive while loop, press CTRL+C if you want to stop it.
