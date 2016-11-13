@@ -2,7 +2,7 @@
 
 This guide shows how to access JF4418 GPIO via Linux command line or how to access GPIO from a C program.
 
-## GPIO Number
+## 1> GPIO Number
 
 S5P4418 have 5 GPIO banks such as GPIOA, GPIOB, GPIOC, GPIOD and GPIOE, each bank has maximum 32 pins (0~31). In order to use GPIO under Linux user space, we need to know GPIO number of a particular pin (also called GPIO pad). Following equation shows the relation between GPIO pad and GPIO number 
 
@@ -21,7 +21,7 @@ For example GPIO number of LED2 (GPIOB11) can be calculated as bellow
 
 GPIO number (LED2) = 32*1 + 11 = 43
 
-## GPIO Command Lines
+## 2> GPIO Command Lines
 
 Standard Linux kernel has inside a special interface allows to access to GPIO pins. After enabling GPIO driver in the Linux kernel, when running Linux there is an interface to allow working with GPIO which is at the following filesystem path "/sys/class/gpio/", we can check the available GPIO interface as bellow command
 
@@ -111,7 +111,7 @@ For example setting GPIOC7 as GPIO input and get it's pin status
 0
 ``` 
 
-## How User Programs Access GPIO
+## 3> How User Programs Access GPIO
 
 All these same operations can be made using a software application. Follow short lines of C code showing how the reproduce the same steps as above (remember to change XX with the GPIO number you want to use).
 
@@ -205,3 +205,4 @@ write(fd, buf, strlen(buf));
 close(fd);
 ``` 
 
+## 4> LED Blinking Program Example 
