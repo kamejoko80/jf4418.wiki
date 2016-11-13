@@ -3,7 +3,7 @@
 
 The purpose is adding download feature into fastboot client so we can load the kernel uImage into DRAM and boot the Linux. This is useful for kernel development. First change fastboot.c to support Linux kernel downloading, add new function load_image() as bellow
 
-```
+```c
 void *load_image(const char *kernel, const char *ramdisk,
                           unsigned *sz, const char *cmdline)
 {
@@ -31,7 +31,7 @@ void *load_image(const char *kernel, const char *ramdisk,
 
 In function main() add new command "download" option
 
-```
+```c
 ...
 else if(!strcmp(*argv, "download")) {
             char *kname = 0;
