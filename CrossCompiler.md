@@ -43,6 +43,7 @@ Build the program
 GCC will generate executable output file name "hello", to run the program, copy hello into JF4418 Linux and run the bellow command
 
 ```
+# chmod a+x hello
 # ./hello
 Hello JF4418
 ```
