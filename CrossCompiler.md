@@ -21,7 +21,7 @@ To check the above setting works or not, try the bellow command :
 # arm-buildroot-linux-gnueabihf-gcc -v
 ```
 
-If there is no happened error, that mean our PATH setting up is completed. For example, let's compile the following simple hello.c program 
+If there is no happened error, that means our PATH setting up is completed. For example, let's compile the following simple hello.c program 
 
 ```c
 
