@@ -34,7 +34,7 @@ int main(int argc, char *argv[])
 }
 ```
 
-Build the program
+To build the program
 
 ```
 # arm-buildroot-linux-gnueabihf-gcc hello.c -o hello
@@ -69,7 +69,7 @@ To check the above setting works or not, try the bellow command :
 
 If there is no happened error, that mean our PATH setting up is completed.
 
-Build hello.c program 
+To build hello.c program 
 
 ```
 # arm-cortexa9-linux-gnueabihf-gcc hello.c -o hello
