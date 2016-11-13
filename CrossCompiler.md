@@ -14,9 +14,22 @@ First we need to define GCC cross compiler location :
 # cd buildroot/buildroot/output/host/usr/bin
 # export PATH=$PATH:$PWD
 
-To check the above setting works or not, try the bellow command
+To check the above setting works or not, try the bellow command :
 
 # arm-buildroot-linux-gnueabihf-gcc -v
 
 If there is no happened error, that mean our PATH setting up is completed 
+```
+
+For example, let's compile the following simple hello.c program 
+
+```javascript
+
+#include <stdio.h>
+
+int main(int argc, char *argv[])
+{
+   printf("Hello\r\n");
+   return 0;
+}
 ```
