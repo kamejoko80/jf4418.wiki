@@ -58,7 +58,8 @@ Ensure MinGW has been installed into Linux PC
 # sudo apt-get install mingw32 tofrodos
 ```
 From Android root source folder
-```
+
+```bash 
 # . build/envsetup.sh
 # lunch sdk-eng
 # cd system/core/fastboot
