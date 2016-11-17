@@ -4,7 +4,7 @@ To boot the Linux, we need to configure u-boot parameters such as bootcmd, boota
 
 **Note that we do this steps just once time right after installing Linux image into micro SD card.**
 
-Insert uSD into uSD card socket on JF4418, after power on, the board runs u-boot with console prompt s5p4418#, run the bellow commands to set up u-boot environment variables
+Insert uSD into uSD card socket on JF4418, after power on, the board runs u-boot with console prompt s5p4418#, run the below commands to set up u-boot environment variables
 
 <details>
     <summary>setenv bootcmd 'fatload mmc 0:1 0x48000000 uImage; bootm 0x48000000'</summary><p>
@@ -36,7 +36,7 @@ init=/sbin/init systemd.show_status=false g_ether.host_addr=82:cf:ce:fa:44:18 lc
 ``` 
 </details>
 
-After reset, Linux system will boot up and requests user login on UART console as bellow
+After reset, Linux system will boot up and requests user login on UART console as below :
 
 ```
 Welcome to Buildroot
@@ -79,7 +79,7 @@ network={
 } 
 ```
 
-Edit file wpa_supplicant.conf as bellow command
+Edit file wpa_supplicant.conf as below command : 
 
 ```
 # vi /etc/wpa_supplicant.conf  
