@@ -1,6 +1,6 @@
 ### DEVICE REQUIREMENT ###
 
-Before working with JF4418 we should prepare items as bellow
+Before working with JF4418 we should prepare items as below : 
 
 1. JF4418 development kit.
 2. 220V/5V DC Power adapter.
