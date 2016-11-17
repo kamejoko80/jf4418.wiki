@@ -45,7 +45,7 @@
 
 ## 2.2 Linux Kernel Configuration
 
-To build 6LowPAN stack for Linux we follow the bellow steps
+To build 6LowPAN stack for Linux we follow the below steps : 
 
 ```
 # export ARCH=arm 
@@ -58,7 +58,7 @@ To enable IEEE 802.15.04 LowPAN stack, go to :
 [*] Networking support --->
        Networking options --->
 
-Then select options as bellow image :
+Then select options as below image :
 ``` 
 
 ![](https://github.com/pdtechvn/jf4418/raw/master/images/Kernel6LowPANConfig_01.jpg)
@@ -82,7 +82,7 @@ Then save kernel configuration file and recompile kernel again :
 
 ## 2.3 Buildroot Configuration
 
-We need some user program such as iz, ping6... to setup 6lowPAN network device, with buildroot we can do as bellow steps
+We need some user program such as iz, ping6... to setup 6lowPAN network device, with buildroot we can do as below steps
 
 ```
 Goto buildroot folder :
