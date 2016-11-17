@@ -6,7 +6,7 @@ To build Linux application for JF4418 we can use GCC cross compiler which is gen
 
 # 1> GCC Cross Compiler From Buildroot
 
-After [compiling buildroot soure code](https://github.com/pdtechvn/jf4418/wiki/InstallFromBuildRootSource) GCC cross compiler will be generated under directory "buildroot/buildroot/output/host/usr", in order to use GCC cross compiler, we should follow the following steps
+After [compiling buildroot soure code](https://github.com/pdtechvn/jf4418/wiki/InstallFromBuildRootSource) GCC cross compiler will be generated under directory "buildroot/buildroot/output/host/usr", in order to use GCC cross compiler, follow these steps : 
 
 First we need to define GCC cross compiler location :
 
@@ -15,7 +15,7 @@ First we need to define GCC cross compiler location :
 # export PATH=$PATH:$PWD
 ```
 
-To check the above setting works or not, try the bellow command :
+To check the above setting works or not, try the below command :
 
 ```
 # arm-buildroot-linux-gnueabihf-gcc -v
@@ -40,7 +40,7 @@ To build the program
 # arm-buildroot-linux-gnueabihf-gcc hello.c -o hello
 ```
 
-GCC will generate executable output file name "hello", to run the program, copy hello into JF4418 Linux and run the bellow command
+GCC will generate executable output file name "hello", to run the program, copy hello into JF4418 Linux and run the below command
 
 ```
 # chmod a+x hello
@@ -50,7 +50,7 @@ Hello JF4418
 
 # 2> GCC Cross Compiler From Pre-buit Executable Images
 
-For quick GCC cross compiler installation, we just download it's pre-buit image and setting the PATH environment variable by the bellow commands
+For quick GCC cross compiler installation, we just download it's pre-buit image and setting the PATH environment variable by the below commands
 
 ```
 # mkdir ext-toolchain
@@ -61,7 +61,7 @@ For quick GCC cross compiler installation, we just download it's pre-buit image 
 # export PATH=$PATH:$PWD
 ``` 
 
-To check the above setting works or not, try the bellow command :
+To check the above setting works or not, try the below command :
 
 ```
 # arm-cortexa9-linux-gnueabihf-gcc -v
