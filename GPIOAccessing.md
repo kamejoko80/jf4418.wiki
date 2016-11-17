@@ -17,7 +17,7 @@ GPIOD : 3
 GPIOE : 4
 ``` 
 
-For example GPIO number of LED2 (GPIOB11) can be calculated as bellow
+For example GPIO number of LED2 (GPIOB11) can be calculated as following equation : 
 
 GPIO number (LED2) = 32*1 + 11 = 43
 
@@ -31,7 +31,7 @@ export       gpiochip0    gpiochip160  gpiochip64   unexport
 gpio158      gpiochip128  gpiochip32   gpiochip96
 ```
 
-The "export" attribute allows registering a GPIO interface, "ls /sys/class/gpio/" command shows available GPIO interface such as gpiochip0, gpiochip160, gpiochip64... if there is no GPIO interface which we want to control so we can register the new GPIO interface as bellow command.
+The "export" attribute allows registering a GPIO interface, "ls /sys/class/gpio/" command shows available GPIO interface such as gpiochip0, gpiochip160, gpiochip64... if there is no GPIO interface which we want to control so we can register the new GPIO interface as below command.
 
 ```
 # echo XX > /sys/class/gpio/export
@@ -209,7 +209,7 @@ close(fd);
 
 ## 4> LED Blinking Program Example 
 
-Let's build a C program which toggles the LED2 every 200 ms. First, take a look and know how to setup [GCC Cross Compiler](https://github.com/pdtechvn/jf4418/wiki/CrossCompiler) and how to compile a simple C program.
+Let's build a simple C program which toggles the LED2 every 200 ms. First, take a look and know how to setup [GCC Cross Compiler](https://github.com/pdtechvn/jf4418/wiki/CrossCompiler) and how to compile a simple C program.
 
 Create a C program with named blinky.c as bellow : 
 
