@@ -1,6 +1,6 @@
 ## BUILD LINUX SOURCE CODE ##
 
-We can compile Linux source code and install to the miro SD card by following bellow steps
+We can compile Linux source code and install to the miro SD card by following below steps
 
 ```
 # mkdir jf4418_buildroot 
