@@ -2,7 +2,7 @@
 
 ## A> INSTALL USING WINDOWS PC
 
-For quick installation, just download a tool named Win32DiskImager and Linux pre-built image as bellow steps 
+For quick installation, just download a tool named Win32DiskImager and Linux pre-built image as below steps :  
 
 1> Download [Win32DiskImager-0.9.5-binary.zip](https://sourceforge.net/projects/win32diskimager/files/Archive/Win32DiskImager-0.9.5-binary.zip)
 
@@ -19,7 +19,7 @@ After finishing the above steps we can boot up the Linux OS now.
 ## B> INSTALL BY USING LINUX PC
 
  Or we can install Linux by using pre-built image, not need to configure and build the source code, simply follow the 
-bellow steps
+below steps : 
 
 <details>
     <summary>git clone https://github.com/pdtechvn/jf4418.git</summary><p>
