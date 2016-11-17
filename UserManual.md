@@ -70,7 +70,7 @@ JF4418 board dimension (mm) as the following image
 # 2. SOFTWARE INSTALLATION GUIDE
 ## 2.1 DISK PARTITION INFORMATION
 
-JF4418 can boot Linux via micro SC card, partition of disk drive as bellow table
+JF4418 can boot Linux via micro SC card, partition of disk drive as below table
 
 | Partition | File System Format | content      |
 |-----------|--------------------|--------------|
