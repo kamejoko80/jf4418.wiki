@@ -6,11 +6,11 @@ For quick installation, just download a tool named Win32DiskImager and Linux pre
 
 1> Download [Win32DiskImager-0.9.5-binary.zip](https://sourceforge.net/projects/win32diskimager/files/Archive/Win32DiskImager-0.9.5-binary.zip)
 
-2> Download [jf4418_buildroot_qt_23102016.zip](https://drive.google.com/open?id=0Bz5BlxpZNJ1nUWZDcEtRWmtzREE)
+2> Download [jf4418_buildroot_qt_23102016.rar](https://drive.google.com/open?id=0Bz5BlxpZNJ1nUWZDcEtRWmtzREE)
 
 3> Extract Win32DiskImager-0.9.5-binary.zip and run Win32DiskImager.exe
 
-4> Extract jf4418_buildroot_qt_23102016.zip we will have jf4418_buildroot_qt_23102016.img
+4> Extract jf4418_buildroot_qt_23102016.rar we will have jf4418_buildroot_qt_23102016.img
 
 5> Select uSD card drive and browse to jf4418_buildroot_qt_23102016.img directory.
 
