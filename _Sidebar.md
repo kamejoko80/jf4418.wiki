@@ -44,11 +44,13 @@
 * [NetBean Cross-Compiler IDE][NetBeanCrossCompilerIDE]
 * [Standard GNU Software][StandardGNUSoftware]
 * [GPIO Accessing][GPIOAccessing]
+* [ALSA Sound][ALSASound]
 * [QT Application][QTApplication]
 
 [NetBeanCrossCompilerIDE]: https://github.com/pdtechvn/jf4418/wiki/NetBeanCrossCompilerIDE
 [StandardGNUSoftware]: https://github.com/pdtechvn/jf4418/wiki/StandardGNUSoftware
-[GPIOAccessing]: https://github.com/pdtechvn/jf4418//wiki/GPIOAccessing 
+[GPIOAccessing]: https://github.com/pdtechvn/jf4418/wiki/GPIOAccessing
+[ALSASound]: https://github.com/pdtechvn/jf4418/wiki/ALSASound 
 [QTApplication]: https://github.com/pdtechvn/jf4418/wiki/QTApplication
 
 #[**Android**](https://github.com/pdtechvn/jf4418/wiki)
