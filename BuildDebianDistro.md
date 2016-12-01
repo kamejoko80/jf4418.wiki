@@ -123,4 +123,8 @@ Tidy up the support files
 
 Now we have Debian Wheezy root file system under rootfs folder. To deploy the Linux, copy file, folder inside rootfs into partition 2 of micro SD card (/dev/mmcblk0p2)
 
+# Pre-built Debian Wheezy Image
+
+[Download Here](https://drive.google.com/open?id=0Bz5BlxpZNJ1nZ1RxUHdOem5xR1U)
+
 [**Reference Page**](https://olimex.wordpress.com/2014/07/21/how-to-create-bare-minimum-debian-wheezy-rootfs-from-scratch/)
