@@ -127,6 +127,14 @@ Now we have Debian Wheezy root file system under rootfs folder. To deploy the Li
 
 [Download Here](https://drive.google.com/open?id=0Bz5BlxpZNJ1nZ1RxUHdOem5xR1U)
 
+Login information : 
+
+```
+Welcome to Buildroot
+buildroot login: root
+Password: jf4418
+```
+
 # Reference
 
 [**Reference Page Here**](https://olimex.wordpress.com/2014/07/21/how-to-create-bare-minimum-debian-wheezy-rootfs-from-scratch/)
