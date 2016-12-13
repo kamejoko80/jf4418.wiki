@@ -18,6 +18,7 @@
 * [Install From Buildroot Source][InstallFromBuildrootSource]
 * [Booting The Linux][BootingTheLinux]
 * [Build Debian Distro][BuildDebianDistro]
+* [Build Yocto][BuildYocto]
 * [Cross Compiler][CrossCompiler]
 
 [VeryFirstStart]: https://github.com/pdtechvn/jf4418/wiki/VeryFirstStart
@@ -26,6 +27,7 @@
 [InstallFromBuildrootSource]: https://github.com/pdtechvn/jf4418/wiki/InstallFromBuildRootSource
 [BootingTheLinux]: https://github.com/pdtechvn/jf4418/wiki/BootingTheLinux
 [BuildDebianDistro]: https://github.com/pdtechvn/jf4418/wiki/BuildDebianDistro
+[BuildYocto]: https://github.com/pdtechvn/jf4418/wiki/BuildYocto
 [CrossCompiler]: https://github.com/pdtechvn/jf4418/wiki/CrossCompiler
 
 #[**Bootloader**](https://github.com/pdtechvn/jf4418/wiki)
