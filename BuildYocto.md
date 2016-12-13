@@ -16,7 +16,6 @@ To build minimal yocto rootfs :
 To build yocto rootfs with graphic support : 
 
 ```
-# ./manual_build.sh core-image-minimal
 # ./manual_build.sh core-image-sato
 ```
 
