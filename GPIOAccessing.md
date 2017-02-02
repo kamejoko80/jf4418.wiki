@@ -4,7 +4,7 @@ This guide shows how to access JF4418 GPIO via Linux command line or how to acce
 
 ## 1> GPIO Number
 
-S5P4418 have 5 GPIO banks such as GPIOA, GPIOB, GPIOC, GPIOD and GPIOE, each bank has maximum 32 pins (0~31). In order to use GPIO under Linux user space, we need to know GPIO number of a particular pin (also called GPIO pad). Following equation shows the relation between GPIO pad and GPIO number 
+S5P4418 has 5 GPIO banks such as GPIOA, GPIOB, GPIOC, GPIOD and GPIOE, each bank has maximum 32 pins (0~31). In order to use GPIO under Linux user space, we need to know GPIO number of a particular pin (also called GPIO pad). Following equation shows the relation between GPIO pad and GPIO number 
 
 ```
 GPIO number = 32*n + bit
