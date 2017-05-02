@@ -1,4 +1,4 @@
-#[**Home**](https://github.com/pdtechvn/jf4418/wiki)
+[**Home**](https://github.com/pdtechvn/jf4418/wiki)
 
 #[**Document**](https://github.com/pdtechvn/jf4418/wiki)
 * [User Manual][UserManual]
