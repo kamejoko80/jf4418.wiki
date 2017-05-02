@@ -51,5 +51,43 @@ $ ./binutils-2.28/configure \
 --enable-interwork \
 --with-gnu-as \
 --with-gnu-ld \
---disable-nls   
-``` 
+--disable-nls
+$ make
+$ make install-strip   
+```
+## 3> Build GMP Library:
+
+```
+$ cd gmp-6.1.2-build
+$ ../gmp-6.1.2/configure \
+--prefix=/c/gnu/install/
+$ make
+$ make install   
+```
+
+## 4> Build MPFR Library:
+
+```
+$ cd mpfr-3.1.5-build
+$ ../mpfr-3.1.5/configure \
+--prefix=/c/gnu/install/ \
+--with-gmp=/c/gnu/install/ \
+--enable-static \
+--disable-shared
+$ make
+$ make install   
+```
+
+## 5> Build MPC Library:
+
+```
+$ mpc-1.0.2-build
+$ ../mpc-1.0.2/configure \
+--prefix=/c/gnu/install/ \
+--with-gmp=/c/gnu/install/ \
+--with-mpfr=/c/gnu/install/ \
+--enable-static \
+--disable-shared
+$ make
+$ make install   
+```
