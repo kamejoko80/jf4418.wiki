@@ -40,17 +40,17 @@ $ mkdir mpc-1.0.2-build
 ## 3> Build Binutils:
 ```
 $ cd binutils-2.28-build
-$ ./binutils-2.28/configure \
---target=arm-a9-eabi \
---prefix=/c/gnu/out \
---disable-win32-registry \ 
---with-cpu=cortex-a9 \
---with-fpu=neon \
---with-float=hard \
---with-mode=thumb \
---enable-interwork \
---with-gnu-as \
---with-gnu-ld \
+$ ./binutils-2.28/configure
+--target=arm-a9-eabi
+--prefix=/c/gnu/out
+--disable-win32-registry 
+--with-cpu=cortex-a9
+--with-fpu=neon
+--with-float=hard
+--with-mode=thumb
+--enable-interwork
+--with-gnu-as
+--with-gnu-ld
 --disable-nls
 $ make
 $ make install-strip   
@@ -59,8 +59,8 @@ $ make install-strip
 
 ```
 $ cd gmp-6.1.2-build
-$ ../gmp-6.1.2/configure \
---prefix=/c/gnu/install/
+$ ../gmp-6.1.2/configure
+--prefix=/c/gnu/install
 $ make
 $ make install   
 ```
@@ -69,10 +69,10 @@ $ make install
 
 ```
 $ cd mpfr-3.1.5-build
-$ ../mpfr-3.1.5/configure \
---prefix=/c/gnu/install/ \
---with-gmp=/c/gnu/install/ \
---enable-static \
+$ ../mpfr-3.1.5/configure
+--prefix=/c/gnu/install
+--with-gmp=/c/gnu/install
+--enable-static
 --disable-shared
 $ make
 $ make install   
@@ -82,11 +82,11 @@ $ make install
 
 ```
 $ cd mpc-1.0.2-build
-$ ../mpc-1.0.2/configure \
---prefix=/c/gnu/install/ \
---with-gmp=/c/gnu/install/ \
---with-mpfr=/c/gnu/install/ \
---enable-static \
+$ ../mpc-1.0.2/configure
+--prefix=/c/gnu/install
+--with-gmp=/c/gnu/install
+--with-mpfr=/c/gnu/install
+--enable-static
 --disable-shared
 $ make
 $ make install   
@@ -96,54 +96,56 @@ $ make install
 
 ```
 $ cd gcc-6.3.0-build
-$ ../gcc-6.3.0/configure \
---target=arm-a9-eabi \ 
---prefix=/c/gnu/out/ \
---with-arch=armv7-a \ 
---with-tune=cortex-a9 \ 
---with-fpu=neon \
---with-float=hard \
---enable-languages=c,c++ \
---disable-win32-registry \
---disable-libffi \ 
---disable-libgomp \ 
---disable-libmudflap \ 
---disable-libquadmath \ 
---disable-libssp \ 
---disable-libstdcxx-pch \ 
---disable-nls \ 
---disable-shared \ 
---disable-threads \ 
---disable-tls \ 
---with-gnu-as \ 
---with-gnu-ld \ 
---with-headers=yes \
---with-headers=../newlib-2.5.0/newlib/libc/include \ 
---with-newlib \ 
---with-gmp=/c/gnu/install \ 
---with-mpfr=/c/gnu/install \ 
---with-mpc=/c/gnu/install \
---with-host-libstdcxx='-static-libgcc -Wl,-Bstatic,-lstdc++,-Bdynamic -lm' \ 
+$ ../gcc-6.3.0/configure
+--target=arm-a9-eabi
+--prefix=/c/gnu/out
+--with-arch=armv7-a 
+--with-tune=cortex-a9 
+--with-fpu=neon
+--with-float=hard
+--enable-languages=c,c++
+--disable-win32-registry
+--disable-libffi
+--disable-libgomp 
+--disable-libmudflap 
+--disable-libquadmath 
+--disable-libssp
+--disable-libstdcxx-pch 
+--disable-nls
+--disable-shared 
+--disable-threads 
+--disable-tls
+--with-gnu-as 
+--with-gnu-ld 
+--with-headers=yes
+--with-headers=../newlib-2.5.0/newlib/libc/include 
+--with-newlib
+--with-gmp=/c/gnu/install 
+--with-mpfr=/c/gnu/install 
+--with-mpc=/c/gnu/install
+--with-host-libstdcxx='-static-libgcc -Wl,-Bstatic,-lstdc++,-Bdynamic -lm' 
 --with-pkgversion='GNU Tools for ARM Cortex-A9'
 $ make
-$ make install
+$ make install-strip
 ```
 
 ## 7> Build Newlib:
 
 ```
 $cd newlib-2.5.0-build
-$ ../newlib-2.5.0/configure \
---target=arm-a9-eabi \ 
---prefix=/c/gnu/out \ 
---with-cpu=cortex-a9 \ 
---with-fpu=neon \ 
---with-float=hard \ 
---with-mode=thumb \ 
---enable-interwork \ 
---disable-multilib \ 
---with-gnu-as \
---with-gnu-ld \
---disable-nls \
---disable-newlib-supplied-syscalls 
+$ ../newlib-2.5.0/configure
+--target=arm-a9-eabi
+--prefix=/c/gnu/out 
+--with-cpu=cortex-a9 
+--with-fpu=neon
+--with-float=hard 
+--with-mode=thumb 
+--enable-interwork 
+--disable-multilib 
+--with-gnu-as
+--with-gnu-ld
+--disable-nls
+--disable-newlib-supplied-syscalls
+$ make
+$ make install 
 ```
