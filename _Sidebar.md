@@ -30,6 +30,11 @@
 [BuildYocto]: https://github.com/pdtechvn/jf4418/wiki/BuildYocto
 [CrossCompiler]: https://github.com/pdtechvn/jf4418/wiki/CrossCompiler
 
+#[**Development Tools**](https://github.com/pdtechvn/jf4418/wiki)
+* [GNU Toolchain][GNUToolChain]
+
+[GNUToolChain]: https://github.com/pdtechvn/jf4418/wiki/GNUToolChain
+
 #[**Bootloader**](https://github.com/pdtechvn/jf4418/wiki)
 * [U-Boot][UBoot]
 
