@@ -26,11 +26,11 @@ gmp-6.1.2.tar.bz2
 mpfr-3.1.5.tar.bz2
 mpc-1.0.2.tar.gz
 ```
-Make build folder for each package:
+Extract these software packages and make build folder for each:
 
 ```
 $ mkdir binutils-2.28-build 
-$ gcc-6.3.0-build 
+$ mkdir gcc-6.3.0-build 
 $ mkdir newlib-2.5.0-build 
 $ mkdir gmp-6.1.2-build 
 $ mkdir mpfr-3.1.5-build 
