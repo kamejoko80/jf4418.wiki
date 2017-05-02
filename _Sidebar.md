@@ -1,10 +1,11 @@
 [**Home**](https://github.com/pdtechvn/jf4418/wiki)
 
 <details>
-    <summary>sudo apt-get update</summary><p>
-```diff
-+ Run this command to update software package pool for your PC Linux
-``` 
+    <summary>[**Document**]</summary><p>
+* [User Manual][UserManual]
+* [Schematic][Schematic]
+* [S5P4418 Reference Manual][S5P4418ReferenceManual]
+* [USB Driver][USBDriver]
 </details>
 
 [**Document**](https://github.com/pdtechvn/jf4418/wiki)
