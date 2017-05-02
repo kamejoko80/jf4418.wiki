@@ -40,16 +40,16 @@ $ mkdir mpc-1.0.2-build
 ## 3> Build Binutils:
 ```
 $ cd binutils-2.28-build
-$ ./binutils-2.28/configure
---target=arm-a9-eabi
---prefix=/c/gnu/out
---disable-win32-registry 
---with-cpu=cortex-a9
---with-fpu=neon
---with-float=hard
---with-mode=thumb
---enable-interwork
---with-gnu-as
---with-gnu-ld
+$ ./binutils-2.28/configure \
+--target=arm-a9-eabi \
+--prefix=/c/gnu/out \
+--disable-win32-registry \ 
+--with-cpu=cortex-a9 \
+--with-fpu=neon \
+--with-float=hard \
+--with-mode=thumb \
+--enable-interwork \
+--with-gnu-as \
+--with-gnu-ld \
 --disable-nls   
 ``` 
