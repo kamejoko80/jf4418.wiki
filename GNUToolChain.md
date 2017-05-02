@@ -8,6 +8,13 @@ Reference the below link to setup MinGW build environment on Windows:
 
 ## 2> Download the following software packages:
 
-Create a working folder: 
+Create a working folder:
+
+```
+$ cd C:
+$ mkdir gnu
+$ pwd
+$ /c/gnu
+``` 
 
  
