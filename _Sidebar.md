@@ -1,6 +1,6 @@
 [**Home**](https://github.com/pdtechvn/jf4418/wiki)
 
-#[**Document**](https://github.com/pdtechvn/jf4418/wiki)
+[**Document**](https://github.com/pdtechvn/jf4418/wiki)
 * [User Manual][UserManual]
 * [Schematic][Schematic]
 * [S5P4418 Reference Manual][S5P4418ReferenceManual]
