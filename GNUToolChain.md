@@ -16,5 +16,14 @@ $ mkdir gnu
 $ pwd
 $ /c/gnu
 ``` 
+Download the following software package and store in /c/gnu folder:
 
+```
+binutils-2.28.tar.bz2
+gcc-6.3.0.tar.bz2
+newlib-2.5.0.tar.gz
+gmp-6.1.2.tar.bz2
+mpfr-3.1.5.tar.bz2
+mpc-1.0.2.tar.gz
+```
  
