@@ -1,10 +1,5 @@
 [**Home**](https://github.com/pdtechvn/jf4418/wiki)
 
-<details>
-<summary>[**Document**]</summary><p>
-[UserManual]: https://github.com/pdtechvn/jf4418/wiki/UserManual
-</details>
-
 [**Document**](https://github.com/pdtechvn/jf4418/wiki)
 * [User Manual][UserManual]
 * [Schematic][Schematic]
