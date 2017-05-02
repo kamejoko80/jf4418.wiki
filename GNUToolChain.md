@@ -81,7 +81,7 @@ $ make install
 ## 5> Build MPC Library:
 
 ```
-$ mpc-1.0.2-build
+$ cd mpc-1.0.2-build
 $ ../mpc-1.0.2/configure \
 --prefix=/c/gnu/install/ \
 --with-gmp=/c/gnu/install/ \
@@ -90,4 +90,60 @@ $ ../mpc-1.0.2/configure \
 --disable-shared
 $ make
 $ make install   
+```
+
+## 6> Build GCC:
+
+```
+$ cd gcc-6.3.0-build
+$ ../gcc-6.3.0/configure \
+--target=arm-a9-eabi \ 
+--prefix=/c/gnu/out/ \
+--with-arch=armv7-a \ 
+--with-tune=cortex-a9 \ 
+--with-fpu=neon \
+--with-float=hard \
+--enable-languages=c,c++ \
+--disable-win32-registry \
+--disable-libffi \ 
+--disable-libgomp \ 
+--disable-libmudflap \ 
+--disable-libquadmath \ 
+--disable-libssp \ 
+--disable-libstdcxx-pch \ 
+--disable-nls \ 
+--disable-shared \ 
+--disable-threads \ 
+--disable-tls \ 
+--with-gnu-as \ 
+--with-gnu-ld \ 
+--with-headers=yes \
+--with-headers=../newlib-2.5.0/newlib/libc/include \ 
+--with-newlib \ 
+--with-gmp=/c/gnu/install \ 
+--with-mpfr=/c/gnu/install \ 
+--with-mpc=/c/gnu/install \
+--with-host-libstdcxx='-static-libgcc -Wl,-Bstatic,-lstdc++,-Bdynamic -lm' \ 
+--with-pkgversion='GNU Tools for ARM Cortex-A9'
+$ make
+$ make install
+```
+
+## 7> Build Newlib:
+
+```
+$cd newlib-2.5.0-build
+$ ../newlib-2.5.0/configure \
+--target=arm-a9-eabi \ 
+--prefix=/c/gnu/out \ 
+--with-cpu=cortex-a9 \ 
+--with-fpu=neon \ 
+--with-float=hard \ 
+--with-mode=thumb \ 
+--enable-interwork \ 
+--disable-multilib \ 
+--with-gnu-as \
+--with-gnu-ld \
+--disable-nls \
+--disable-newlib-supplied-syscalls 
 ```
