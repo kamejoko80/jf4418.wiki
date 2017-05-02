@@ -1,5 +1,12 @@
 [**Home**](https://github.com/pdtechvn/jf4418/wiki)
 
+<details>
+    <summary>sudo apt-get update</summary><p>
+```diff
++ Run this command to update software package pool for your PC Linux
+``` 
+</details>
+
 [**Document**](https://github.com/pdtechvn/jf4418/wiki)
 * [User Manual][UserManual]
 * [Schematic][Schematic]
