@@ -26,7 +26,7 @@ gmp-6.1.2.tar.bz2
 mpfr-3.1.5.tar.bz2
 mpc-1.0.2.tar.gz
 ```
-Extract these software packages and make build folder for each:
+Extract the software packages and make build folder for each:
 
 ```
 $ mkdir binutils-2.28-build 
