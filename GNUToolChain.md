@@ -61,6 +61,8 @@ $ make install-strip
 $ cd gmp-6.1.2-build
 $ ../gmp-6.1.2/configure
 --prefix=/c/gnu/install
+--enable-static
+--disable-shared
 $ make
 $ make install   
 ```
@@ -106,6 +108,7 @@ $ ../gcc-6.3.0/configure
 --enable-languages=c,c++
 --disable-win32-registry
 --disable-nls
+--disable-shared
 --with-headers=yes
 --with-headers=../newlib-2.5.0/newlib/libc/include 
 --with-newlib 
