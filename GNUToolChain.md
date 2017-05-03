@@ -145,4 +145,15 @@ $ apt-get install binutils-mingw-w64-i686
 $ apt-get install gcc-mingw-w64-i686
 ```
 
-To build GNU toolchain, we can also use the above configuration steps with additional --host=i686-w64-mingw32 into configure arguments, note that we must change --prefix=$WORKDIR/out, --prefix=$WORKDIR/install acordingly.
+To build GNU toolchain, we can also use the above configuration steps with additional 
+
+```
+--host=i686-w64-mingw32 
+```
+
+into configure arguments, note that we must change the --prefix accordingly 
+
+```
+--prefix=$WORKDIR/out, 
+--prefix=$WORKDIR/install 
+```
