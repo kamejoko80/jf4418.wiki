@@ -105,6 +105,7 @@ $ ../gcc-6.3.0/configure
 --with-float=hard
 --enable-languages=c,c++
 --disable-win32-registry
+--disable-nls
 --with-headers=yes
 --with-headers=../newlib-2.5.0/newlib/libc/include 
 --with-newlib 
