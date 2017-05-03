@@ -135,3 +135,14 @@ $ ../newlib-2.5.0/configure
 $ make
 $ make install 
 ```
+
+## 2> Build Environment (Linux MinGW Cross Compiler)
+
+Building GNU toolchain using Windows MinGW is very slow, we can speed up by using Linux MinGW cross compiler environment, firstly install some necessary MinGW packages into Linux (Ubuntu 12.04)
+
+```
+$ apt-get install binutils-mingw-w64-i686
+$ apt-get install gcc-mingw-w64-i686
+```
+
+To build GNU toolchain, we can also use the above configuration steps with additional --host=i686-w64-mingw32 into configure arguments, note that we must change --prefix=$WORKDIR/out, --prefix=$WORKDIR/install acordingly.
