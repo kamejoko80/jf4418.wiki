@@ -1,6 +1,6 @@
 # Build GNU Toolchain for ARM Cortex-A9
 
-## 1> Build Environment (MinGW)
+## A> Build Environment (MinGW)
 
 Reference the below link to setup MinGW build environment on Windows:
  
@@ -156,7 +156,7 @@ $ make
 $ make install
 ```
 
-## 2> Build Environment (Linux MinGW Cross Compiler)
+## B> Build Environment (Linux MinGW Cross Compiler)
 
 Building GNU toolchain using Windows MinGW is very slow, we can speed up by using Linux MinGW cross compiler environment, firstly install some necessary MinGW packages into Linux (Ubuntu 12.04)
 
