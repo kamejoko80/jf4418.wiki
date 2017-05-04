@@ -143,7 +143,9 @@ $ CFLAGS_FOR_TARGET="-DPREFER_SIZE_OVER_SPEED=1 -Os" ../newlib-2.5.0/configure
 $ make
 $ make install 
 ```
-Note: We define PREFER_SIZE_OVER_SPEED=1 in CFLAGS_FOR_TARGET to optimize the newlib code size and misaligned memory access is disabled also. This avoids data abort exception of ARM Cortex-A9 bare metal project because after reset ARM Cortex-A9 disables unaligned memory accessing by hardware. 
+Note: 
+
+We define PREFER_SIZE_OVER_SPEED=1 in CFLAGS_FOR_TARGET to optimize the newlib code size and misaligned memory access is disabled also. This avoids data abort exception of ARM Cortex-A9 bare metal project because after reset ARM Cortex-A9 disables unaligned memory accessing by hardware. 
 
 ## 8> Build GDB:
 
