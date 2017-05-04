@@ -6,6 +6,8 @@ Reference the below link to setup MinGW build environment on Windows:
  
 [MinGW Setup](https://github.com/RIOT-OS/RIOT/wiki/Build-RIOT-on-Windows-OS)
 
+Note: We should turn off antivirus program before building GCC
+
 ## 2> Download the following software packages:
 
 Create a working folder:
