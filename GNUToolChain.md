@@ -160,6 +160,6 @@ To build GNU toolchain, we can also use the above configuration steps with addit
 into configure arguments, note that we must change the --prefix accordingly 
 
 ```
---prefix=$WORKDIR/out, 
+--prefix=$WORKDIR/out 
 --prefix=$WORKDIR/install 
 ```
