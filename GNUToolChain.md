@@ -27,6 +27,7 @@ newlib-2.5.0.tar.gz
 gmp-6.1.2.tar.bz2
 mpfr-3.1.5.tar.bz2
 mpc-1.0.2.tar.gz
+gdb-7.9.tar.xz
 ```
 Extract the software packages and make build folder for each:
 
@@ -37,6 +38,7 @@ $ mkdir newlib-2.5.0-build
 $ mkdir gmp-6.1.2-build 
 $ mkdir mpfr-3.1.5-build 
 $ mkdir mpc-1.0.2-build
+$ mkdir gdb-7.9-build
 ```
 
 ## 3> Build Binutils:
@@ -140,6 +142,18 @@ $ ../newlib-2.5.0/configure
 --disable-newlib-supplied-syscalls
 $ make
 $ make install 
+```
+
+## 8> Build GDB:
+
+```
+$ cd gdb-7.9-build
+$ ../gdb-7.9/configure 
+--target=arm-a9-eabi 
+--prefix=/c/gnu/out 
+--disable-nls
+$ make
+$ make install
 ```
 
 ## 2> Build Environment (Linux MinGW Cross Compiler)
