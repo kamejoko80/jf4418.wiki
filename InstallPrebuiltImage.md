@@ -25,6 +25,7 @@ below steps :
 
 <details>
     <summary>git clone https://github.com/pdtechvn/jf4418.git</summary><p>
+
 ```diff
 + Run this command to download the necessary script, Linux image from github server.
 ``` 
@@ -32,6 +33,7 @@ below steps :
 
 <details>
     <summary>cd jf4418/prebuilt/buildroot</summary><p>
+
 ```diff
 + Goto prebuilt image directory.
 ``` 
@@ -42,6 +44,7 @@ into micro SD card.
 
 <details>
     <summary>sudo ./fusing.sh /dev/sdc</summary><p>
+
 ```diff
 + This command does the following steps :
 + Erase disk partition if any
