@@ -2,11 +2,15 @@
 
 This guideline shows how to build RIOT and run RIOT on the JF4418 development kit.
 
-## 1> Windows 7 environment setting:
+## 1> Hardware Connection
+
+![Hardware Connection](https://github.com/pdtechvn/jf4418/raw/master/images/6LowPANConnection.png)
+
+## 2> Windows 7 environment setting:
 
   [Please follow this link](https://github.com/RIOT-OS/RIOT/wiki/Build-RIOT-on-Windows-OS)
 
-## 2> Install GCC Toolchain:
+## 3> Install GCC Toolchain:
 
   Download GCC toolchain as bellow link:
 
@@ -14,7 +18,7 @@ This guideline shows how to build RIOT and run RIOT on the JF4418 development ki
 
   Extract the tarball and copy into installation directory i.e C:\arm-a9-eabi, then update the windows PATH environment variable before using the compiler.
    
-## 3> Get RIOT source code:
+## 4> Get RIOT source code:
 
 ```
 $ git clone https://github.com/kamejoko80/RIOT.git
@@ -23,7 +27,7 @@ $ git fetch origin
 $ git checkout --track origin/S5P4418
 ```
 
-## 4> Build RIOT for JF4418:
+## 5> Build RIOT for JF4418:
 
 Open MinGW shell and do the following commands:
 
@@ -37,7 +41,7 @@ After that, we have the executable under
 examples/gnrc_networking/bin/jellyfish/gnrc_networking.elf
 ```
 
-## 4> Running RIOT on JF4418:
+## 6> Running RIOT on JF4418:
  
 First, we convert executable file .elf to .bin
 
