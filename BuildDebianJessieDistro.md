@@ -89,7 +89,7 @@ Some other prompt will appear during the configuration. Reply to them as you lik
 
 When finished the target rootfs will be almost ready to be moved on the target microSD but it still needs some last extra configuration file before using it.
 
-Create a script "acqua.sh"
+Create a script "jf4418.sh"
 
 ```
 #!/bin/sh
