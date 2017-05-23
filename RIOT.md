@@ -6,7 +6,15 @@ This guideline shows how to build RIOT and run RIOT on the JF4418 development ki
 
   [Please follow this link](https://github.com/RIOT-OS/RIOT/wiki/Build-RIOT-on-Windows-OS)
 
-## 2> Get RIOT source code:
+## 2> Install GCC Toolchain:
+
+  Download GCC toolchain as bellow link:
+
+  [arm-cortexa9-linux-gnueabihf-4.9.3.tar.xz](https://github.com/pdtechvn/toolschain/raw/master/arm-cortexa9-linux-gnueabihf-4.9.3.tar.xz)
+
+  Extract the tarball and copy into installation directory i.e C:\arm-a9-eabi, then update the windows PATH environment variable as well.
+   
+## 3> Get RIOT source code:
 
 ```
 $ git clone https://github.com/kamejoko80/RIOT.git
@@ -15,13 +23,13 @@ $ git fetch origin
 $ git checkout --track origin/S5P4418
 ```
 
-## 3> Build RIOT for JF4418:
+## 4> Build RIOT for JF4418:
 
 Open MinGW shell and do the following commands:
 
 ```
 $ cd RIOT/examples/gnrc_networking
-$ make BOARD=jellyfish
+$ make TARGET_ARCH=arm-a9-eabi BOARD=jellyfish
 ```
 After that, we have the executable under 
 
