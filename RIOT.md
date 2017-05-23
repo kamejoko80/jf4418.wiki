@@ -51,29 +51,4 @@ u-boot> go 0x48000000
 
 # YOUTUBE DEMO CLIP
 
-	
-Complete Example
-
-Expanding on @MGA's Answer
-While its not possible to embed a video in Markdown you can "fake it" by including a valid linked-image in your Markdown file, using this format:
-
-[![IMAGE ALT TEXT](http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](http://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE "Video Title")
-
-Explanation of the Markdown
-
-If this markdown snippet looks complicated, break it down into two parts:
-
-an image
-![image alt text](http//example.io/link-to-image)
-wrapped in a link
-[link text](http//example.io/my-link "link title")
-
-Example using Valid Markdown and YouTube Thumbnail:
-
-Everything Is AWESOME
-
-We are sourcing the thumbnail image directly from YouTube and linking to the actual video, so when the person clicks the image/thumbnail they will be taken to the video.
-
-Code:
-
 [Demo](https://www.youtube.com/watch?v=UWRXe6LUaw4)
