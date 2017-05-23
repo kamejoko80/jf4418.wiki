@@ -81,7 +81,7 @@ Configure now the Debian packages using the armel CPU emulator QEMU and chroot t
 
 At this prompt:!
 
-[](jf4418/images/configuring_dash.jpg)
+[](https://github.com/pdtechvn/jf4418/blob/master/images/configuring_dash.jpg)
 
 
 
