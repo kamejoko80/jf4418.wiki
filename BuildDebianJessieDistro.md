@@ -52,3 +52,31 @@ source=http://cdn.debian.net/debian/
 packages=locales adduser nano less wget dialog usbutils
 source=http://cdn.debian.net/debian/
 ```
+
+## Create the root filesystem
+
+When your multistrap.conf file is ready launch type:
+
+- Configure without FPU support:
+
+```
+~/debian_jessie$ sudo multistrap -a armel -f multistrap_jf4418.conf
+```
+
+- Configure with FPU support:
+
+```
+~/debian_jessie$ sudo multistrap -a armhf -f multistrap_jf4418.conf
+```
+
+At the end of this procedure the directory target-rootfs directory will contents the whole rootfs tree to be moved into the second partition of an Acme board bootable microSD.
+
+Configure now the Debian packages using the armel CPU emulator QEMU and chroot to create a jail where dpkg will see the target-rootfs as its root (/) directory.
+
+```
+~/debian_jessie$ sudo cp /usr/bin/qemu-arm-static target-rootfs/usr/bin
+~/debian_jessie$ sudo mount -o bind /dev/ target-rootfs/dev/
+~/debian_jessie$ sudo LC_ALL=C LANGUAGE=C LANG=C chroot target-rootfs dpkg --configure -a
+```
+
+
