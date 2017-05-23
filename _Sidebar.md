@@ -17,7 +17,8 @@
 * [Install Prebuilt Image][InstallPrebuiltImage]
 * [Install From Buildroot Source][InstallFromBuildrootSource]
 * [Booting The Linux][BootingTheLinux]
-* [Build Debian Distro][BuildDebianDistro]
+* [Build Debian Wheezy Distro][BuildDebianDistro]
+* [Build Debian Jessie Distro][BuildDebianJessieDistro]
 * [Build Yocto][BuildYocto]
 * [Cross Compiler][CrossCompiler]
 
@@ -27,6 +28,7 @@
 [InstallFromBuildrootSource]: https://github.com/pdtechvn/jf4418/wiki/InstallFromBuildRootSource
 [BootingTheLinux]: https://github.com/pdtechvn/jf4418/wiki/BootingTheLinux
 [BuildDebianDistro]: https://github.com/pdtechvn/jf4418/wiki/BuildDebianDistro
+[BuildDebianJessieDistro]: https://github.com/pdtechvn/jf4418/wiki/BuildDebianJessieDistro
 [BuildYocto]: https://github.com/pdtechvn/jf4418/wiki/BuildYocto
 [CrossCompiler]: https://github.com/pdtechvn/jf4418/wiki/CrossCompiler
 
