@@ -51,5 +51,4 @@ u-boot> go 0x48000000
 
 # YOUTUBE DEMO CLIP
 
-![Youtube demo](https://www.youtube.com/watch?v=UWRXe6LUaw4)
-
+[Demo](https://www.youtube.com/watch?v=UWRXe6LUaw4)
