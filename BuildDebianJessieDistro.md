@@ -79,9 +79,9 @@ Configure now the Debian packages using the armel CPU emulator QEMU and chroot t
 ~/debian_jessie$ sudo LC_ALL=C LANGUAGE=C LANG=C chroot target-rootfs dpkg --configure -a
 ```
 
-At this prompt:!
+At this prompt:
 
-[](https://raw.githubusercontent.com/pdtechvn/jf4418/master/images/configuring_dash.jpg)
+(https://raw.githubusercontent.com/pdtechvn/jf4418/master/images/configuring_dash.jpg)
 
 
 
