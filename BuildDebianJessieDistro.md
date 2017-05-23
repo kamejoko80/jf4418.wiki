@@ -132,3 +132,57 @@ echo proc /proc proc defaults 0 0 >> $filename
 filename=$TARGET_ROOTFS_DIR/etc/apt/sources.list
 echo deb http://http.debian.net/debian/ jessie main contrib non-free > $filename
 ```
+
+```
+~/debian_jessie$ chmod +x jf4418.sh
+~/debian_jessie$ sudo ./jf4418.sh
+```
+
+create now the target root login password:
+
+```
+~/debian_jessie$ sudo chroot target-rootfs passwd
+Enter new UNIX password: type your password
+Retype new UNIX password: type your password again
+passwd: password updated successfully
+```
+
+If you want to take a look to the packages installed type:
+
+```
+~/debian_jessie$ sudo chroot target-rootfs dpkg --get-selections | more
+```
+
+Check the Debian version installed:
+
+```
+~/debian_jessie$ cat target-rootfs/etc/debian_version
+8.8
+```
+
+Then remove the qemu-arm-static executable:
+
+```
+~/debian_jessie$ sudo rm target-rootfs/usr/bin/qemu-arm-static
+```
+
+## Enable the root access via ssh
+
+By default the sshd server is installed inhibiting the root login via ssh. To enabled it change in target-rootfs/etc/ssh/sshd_config this line:
+
+```
+PermitRootLogin without-password
+```
+
+with this:
+
+```
+PermitRootLogin yes
+```
+
+Now you can copy the rootfs contents on microSD and boot the Debian Jessie distro, enjoy !
+
+---------------------
+
+
+[Referenced Link](https://www.acmesystems.it/debian_jessie)
