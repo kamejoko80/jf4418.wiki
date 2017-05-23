@@ -12,7 +12,7 @@ Before working with JF4418 we should prepare items as below :
 
 ### HOW TO CONNECT THE BOARD ###
 
-See image bellow 
+See image below 
 
 ![](https://github.com/pdtechvn/jf4418/raw/master/images/BoardConnection.jpeg)
 
