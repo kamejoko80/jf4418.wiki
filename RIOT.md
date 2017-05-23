@@ -1,6 +1,6 @@
 # BUILD RIOT FOR JF4418
 
-This guideline shows how to build RIOT and run RIOT on JF4418 development kit.
+This guideline shows how to build RIOT and run RIOT on the JF4418 development kit.
 
 ## 1> Windows 7 environment setting:
 
@@ -15,5 +15,41 @@ $ git fetch origin
 $ git checkout --track origin/S5P4418
 ```
 
+## 3> Build RIOT for JF4418:
+
+Open MinGW shell and do the following commands:
+
+```
+$ cd RIOT/examples/gnrc_networking
+$ make BOARD=jellyfish
+```
+After that, we have the executable under 
+
+```
+examples/gnrc_networking/bin/jellyfish/gnrc_networking.elf
+```
+
+## 4> Running RIOT on JF4418:
  
+First, we convert executable file .elf to .bin
+
+```
+$ arm-a9-eabi-objcopy -O binary gnrc_networking.elf gnrc_networking.bin
+```
+
+Copy gnrc_networking.bin into micro SDCard (FAT partition), we copy binary image to DDR RAM by using u-boot commands
+
+```
+u-boot > fatload mmc 0:1 0x48000000 gnrc_networking.bin
+``` 
+
+Then run the RIOT OS:
+
+```
+u-boot> go 0x48000000
+```
+
+# YOUTUBE DEMO CLIP
+
+![Youtube demo](https://www.youtube.com/watch?v=UWRXe6LUaw4)
 
