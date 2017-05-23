@@ -83,6 +83,8 @@
 [**RTOS**](https://github.com/pdtechvn/jf4418/wiki)
 * [FreeRTOS][FreeRTOS]
 * [OSEK][OSEK]
+* [RIOT][RIOT]
 
 [FreeRTOS]: https://github.com/pdtechvn/jf4418/wiki/FreeRTOS
 [OSEK]: https://github.com/pdtechvn/jf4418/wiki/OSEK
+[RIOT]: https://github.com/pdtechvn/jf4418/wiki/RIOT
