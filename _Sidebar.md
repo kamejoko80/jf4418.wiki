@@ -40,7 +40,7 @@
 [**Bootloader**](https://github.com/pdtechvn/jf4418/wiki)
 * [U-Boot][UBoot]
 
-[UBoot]: https://github.com/pdtechvn/jf4418/UBoot
+[UBoot]: https://github.com/pdtechvn/jf4418/wiki/UBoot
 
 [**Linux Kernel**](https://github.com/pdtechvn/jf4418/wiki)
 * [Linux-3.4.x][Linux-3.4.x]
