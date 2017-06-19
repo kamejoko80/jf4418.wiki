@@ -14,7 +14,7 @@ This guideline shows how to build RIOT and run RIOT on the JF4418 development ki
 
   Download GCC toolchain as bellow link:
 
-  [arm-cortexa9-linux-gnueabihf-4.9.3.tar.xz](https://github.com/pdtechvn/toolschain/raw/master/arm-cortexa9-linux-gnueabihf-4.9.3.tar.xz)
+  [arm-a9-eabi-6.3.0-2017q2-20170504-win32.zip](https://github.com/pdtechvn/toolschain/raw/master/arm-a9-eabi-6.3.0-2017q2-20170504-win32.zip)
 
   Extract the tarball and copy into installation directory i.e C:\arm-a9-eabi, then update the windows PATH environment variable before using the compiler.
    
