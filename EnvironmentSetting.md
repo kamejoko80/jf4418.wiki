@@ -19,7 +19,7 @@ Update Ubuntu and install some necessary software packages
 
 <details>
 <summary>sudo apt-get install git-core gnupg flex bison gperf build-essential zip curl libc6-dev 
-libncurses5-dev x11proto-core-dev libx11-dev libreadline6-dev libgl1-mesa-glx libgl1-mesa-dev g++-multilib mingw32 tofrodos python-markdown libxml2-utils xsltproc zlib1g-dev minicom tftpd uboot-mkimage expect libgl1-mesa-dri</summary><p>
+libncurses5-dev x11proto-core-dev libx11-dev libreadline6-dev libgl1-mesa-glx libgl1-mesa-dev g++-multilib mingw32 tofrodos python-markdown libxml2-utils xsltproc zlib1g-dev minicom tftpd u-boot-tools expect libgl1-mesa-dri</summary><p>
 
 ```diff
 + This command will install necessary software packages which are required for built environment.
