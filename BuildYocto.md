@@ -3,8 +3,8 @@
 Download source code by using the following comands : 
 
 ```
-# git clone https://github.com/pdtechvn/yocto.git
-# cd yocto
+# git clone https://github.com/kamejoko80/yocto-jf4418.git
+# cd yocto-jf4418
 ```
 
 To build minimal yocto rootfs : 
