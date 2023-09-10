@@ -3,13 +3,13 @@
 First clone u-boot source code from Github:
 
 ```
-# git clone https://github.com/pdtechvn/u-boot.git
+# git clone https://github.com/kamejoko80/u-boot-jf4418.git
 ```
 
 Run the below script to build u-boot:
 
 ```
-# cd u-boot
+# cd u-boot-jf4418
 # ./build_uboot.sh
 ```
 
